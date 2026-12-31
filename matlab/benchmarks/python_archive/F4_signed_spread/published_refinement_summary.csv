@@ -1,0 +1,9 @@
+legacy_case,case,source,d,method,median_rms,worst_rms,median_narrow_rms,median_recovery,median_sampled_residual,median_transported_probe_residual
+F5,F4,archived_stage18_rounded_table,100,"Fixed march, 30",0.00089,0.00149,0.000278,0.000888,1.42e-05,0.000385
+F5,F4,archived_stage18_rounded_table,100,"Fixed march, 60",0.00124,0.00466,0.000557,0.00124,1.84e-05,0.000384
+F5,F4,archived_stage18_rounded_table,100,"Fixed march, 120",0.0131,0.0708,0.00323,0.0131,0.000125,0.000697
+F5,F4,archived_stage18_rounded_table,100,"Global, 30",0.00097,0.00133,0.000256,0.000967,1.29e-05,0.000371
+F5,F4,archived_stage18_rounded_table,100,"Global, 60",0.00097,0.00133,0.000256,0.000967,1.29e-05,0.000371
+F5,F4,archived_stage18_rounded_table,100,"Global, 120",0.00097,0.00133,0.000256,0.000967,1.29e-05,0.000371
+F5,F4,archived_stage18_rounded_table,100,"Transport march, 60",0.000904,0.00132,0.00027,0.000902,1.95e-05,0.000107
+F5,F4,archived_stage18_rounded_table,100,"Transport march, 120",0.000914,0.00128,0.000285,0.000912,2.17e-05,0.000107

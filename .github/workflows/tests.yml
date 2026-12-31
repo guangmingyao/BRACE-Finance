@@ -1,0 +1,28 @@
+name: Numerical smoke tests
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: python
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+      MKL_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -r requirements-reproduction.txt
+      - run: python scripts/manifest.py
+      - run: python -m unittest discover -s tests -v
+      - run: python scripts/verify_data.py
+      - run: python -m brace_finance F1 --dimension 1
+      - run: python scripts/verify_extensions.py
+      - run: python scripts/verify_resolution.py
+      - run: python scripts/verify_manuscript.py --out generated/manuscript_audit

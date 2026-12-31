@@ -1,0 +1,73 @@
+% Suggested insertion at the end of Section 4.1, after the current timing protocol.
+% Retain the legacy comparisons explicitly as separate cohorts, where used.
+\paragraph{Computational environment and standardized timing.}
+A separate serial timing study is conducted for all five
+benchmark contracts on an x86-64 Linux environment with an
+AMD EPYC 9V74 processor, nine logical processors available
+to the process, and approximately 9.7 GiB of system memory.
+The implementation uses Python 3.12.16, NumPy 2.3.5,
+SciPy 1.17.0, and OpenBLAS 0.3.30. All timed calculations
+are performed sequentially in a single process with one BLAS
+thread. The elapsed wall-clock time is measured in seconds
+using a high-resolution monotonic timer.
+
+For each benchmark and dimension, three matched seeds
+are used. Each trial evaluates 64 independently generated
+ordinary states at the five positive times
+$\tau=0.01,0.05,0.25,0.5,1$, giving 320 price queries.
+For BRACE-Finance, the setup includes construction of the
+working bank and reduced space, assembly of the lifted
+forcing, and space--time residual recovery. The evaluation
+time is the cost of evaluating the recovered approximation
+at the prescribed query points. Direct pricing methods
+have no separate reusable-surface setup; their preprocessing
+is included in the evaluation time. Model parameters and
+query states are available in memory before timing.
+Reference generation, error scoring, and file writing
+are excluded.
+
+The BRACE-Finance spatial spaces and coefficients are
+recomputed for each trial; no reference prices are used in
+the fitting procedure. The reference arrays are obtained
+from the corresponding independent accuracy-validation
+experiments. The fresh predictions are checked against the
+archived predictions after timing. Table~\ref{tab:final_serial_all}
+reports the three-seed median setup, evaluation, and total
+times, together with the minimum and maximum per-trial
+total times. Earlier timing comparisons use the respective
+workloads specified in their captions and are reported
+separately. These measurements characterize the prescribed
+workload and implementation, rather than establishing
+dimension-independent computational complexity.
+
+% Insert the table near the end of Section 4.1 or at the end of the numerical results.
+% Adjust the path if you upload the file into a different Overleaf folder.
+\input{tables/timing_all_benchmarks}
+
+% Suggested short interpretation immediately after the standardized table,
+% or distribute to the respective examples and avoid repeating the points.
+For the arithmetic basket call, the median total
+computational time increases from $4.193$ seconds in 100
+dimensions to $26.687$ seconds in 500 dimensions, while the
+median relative pricing RMS error remains of order $10^{-5}$
+and the spatial rank remains 45. These results indicate
+that the cost depends on both the nominal dimension and
+the payoff-adapted working-bank evaluations, rather than
+on the compressed rank alone. They do not establish an
+asymptotic complexity order.
+
+For the 100-dimensional signed spread call, transported
+recovery reduces the median relative pricing error from
+$2.27\times10^{-3}$ to $7.21\times10^{-4}$ in this matched
+cohort, with median total times of $5.092$ and $5.305$
+seconds, respectively. The 50-dimensional results do not
+show the same accuracy improvement. The direct pricing
+comparisons continue to favor specialized integration
+for certain price-only workloads. In particular, high-budget
+conditional RQMC is faster and more accurate on the tested
+500-dimensional arithmetic basket batch, while specialized
+conditional quadrature is markedly faster and more accurate
+for the maximum call. The principal additional capability
+of BRACE-Finance is the construction of a reusable pricing
+surface, not universal superiority in the computation of
+a single batch of prices.

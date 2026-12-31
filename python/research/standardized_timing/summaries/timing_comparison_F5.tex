@@ -1,0 +1,22 @@
+\begin{table}[!htbp]
+\centering
+\small
+\caption{Standardized timing and pricing discrepancy for F5. Three matched seeds per dimension; 320 positive-time price queries per seed. Median relative RMS reference uncertainty (8D: $5.42\times10^{-11}$). Finite numerical reference uncertainties are not error certificates.}
+\label{tab:final_serial_F5}
+\begin{tabular}{@{}rlccrrr@{}}
+\toprule
+$d$ & Method & Median RMS & Worst RMS & Setup (s) & Eval. (s) & Total (s) \\
+\midrule
+8 & BRACE fixed & $2.40\times10^{-4}$ & $2.65\times10^{-4}$ & 24.052 & 0.402 & 24.454 \\
+8 & BRACE transported & $1.98\times10^{-4}$ & $2.08\times10^{-4}$ & 25.364 & 0.538 & 25.865 \\
+8 & MC $2^{10}\times4$ & $7.96\times10^{-3}$ & $1.08\times10^{-2}$ & $0$ & 0.121 & 0.121 \\
+8 & MC $2^{12}\times4$ & $3.17\times10^{-3}$ & $3.84\times10^{-3}$ & $0$ & 0.481 & 0.481 \\
+8 & MC $2^{14}\times4$ & $1.86\times10^{-3}$ & $3.96\times10^{-3}$ & $0$ & 1.866 & 1.866 \\
+8 & PCA RQMC $2^{10}\times4$ & $8.04\times10^{-4}$ & $8.37\times10^{-4}$ & $0$ & 0.156 & 0.156 \\
+8 & PCA RQMC $2^{12}\times4$ & $3.27\times10^{-4}$ & $3.39\times10^{-4}$ & $0$ & 0.529 & 0.529 \\
+8 & PCA RQMC $2^{14}\times4$ & $1.06\times10^{-4}$ & $1.23\times10^{-4}$ & $0$ & 2.387 & 2.387 \\
+8 & GH/GL 12 $\times$ 48 & $1.81\times10^{-7}$ & $1.88\times10^{-7}$ & $0$ & 0.069 & 0.069 \\
+8 & GH/GL 24 $\times$ 96 & $5.42\times10^{-11}$ & $6.06\times10^{-11}$ & $0$ & 0.297 & 0.297 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,6 @@
+500D arithmetic basket; frozen Stage18 fit; seed 31021
+F3_d500_31021 march60 obj 3.066e-05 common 3.066e-05 gain None secs 33.5
+F3_d500_31021 global60 obj 2.85e-05 common 2.85e-05 gain None secs 34.0
+Reference: 65536 points x 8 scrambles; states 64
+Reference: 65536 points x 8 scrambles; states 64
+DONE F3_d500_31021 [('march60', 1.32e-05), ('global60', 1.26e-05)] secs 579.9

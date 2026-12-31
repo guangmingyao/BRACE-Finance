@@ -1,0 +1,23 @@
+\begin{table}[!htbp]
+\centering
+\small
+\caption{Accuracy and computational cost for the
+500-dimensional arithmetic basket call under the
+standardized timing protocol. Each trial evaluates
+320 prices, and the reported results are medians
+over three matched seeds. The median relative RMS
+reference uncertainty is $1.16\times10^{-6}$.}
+\label{tab:comparison_F3_500D}
+\begin{tabular}{@{}lcc@{}}
+\toprule
+Method & Median relative RMS & Total time (s)\\
+\midrule
+BRACE-Finance
+& $1.03\times10^{-5}$ & 26.687\\
+Conditional RQMC ($2^{12}\times4$)
+& $1.74\times10^{-5}$ & 4.296\\
+Conditional RQMC ($2^{14}\times4$)
+& $3.11\times10^{-6}$ & 18.969\\
+\bottomrule
+\end{tabular}
+\end{table}

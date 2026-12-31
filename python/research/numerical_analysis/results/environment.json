@@ -1,0 +1,52 @@
+{
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "threadpools": [
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libscipy_openblas",
+      "filepath": "libscipy_openblas64_-fdde5778.so",
+      "version": "0.3.30",
+      "threading_layer": "pthreads",
+      "architecture": "SkylakeX"
+    },
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libscipy_openblas",
+      "filepath": "libscipy_openblas-6cdc3b4a.so",
+      "version": "0.3.30",
+      "threading_layer": "pthreads",
+      "architecture": "SkylakeX"
+    }
+  ],
+  "dimensions": [
+    8,
+    100,
+    500
+  ],
+  "seeds": [
+    31021,
+    31031,
+    31041
+  ],
+  "query_states": 64,
+  "query_times": [
+    0.0,
+    0.0001,
+    0.001,
+    0.005,
+    0.01,
+    0.05,
+    0.25,
+    0.5,
+    1.0
+  ],
+  "method": "fixed sequential BRACE",
+  "note": "Serial fit and online timings; cache reset per fit; excludes reference generation, comparison and diagnostic replay checks."
+}

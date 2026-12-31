@@ -1,0 +1,140 @@
+test_covariance_and_payoffs (test_stage1.Stage1Tests.test_covariance_and_payoffs) ... ok
+test_fd_1d (test_stage1.Stage1Tests.test_fd_1d) ... ok
+test_gaussian_reference (test_stage1.Stage1Tests.test_gaussian_reference) ... ok
+test_max_reference (test_stage1.Stage1Tests.test_max_reference) ... ok
+test_one_dimensional_formula (test_stage1.Stage1Tests.test_one_dimensional_formula) ... ok
+test_operator (test_stage1.Stage1Tests.test_operator) ... ok
+test_payoff_probe_operator (test_stage1.Stage1Tests.test_payoff_probe_operator) ... ok
+test_bernstein_hull_and_temporal_cache (test_stage10.Stage10Tests.test_bernstein_hull_and_temporal_cache) ... ok
+test_constraint_rhs_matches_physical_margins (test_stage10.Stage10Tests.test_constraint_rhs_matches_physical_margins) ... ok
+test_cumulant_dense_and_grouped_derivatives (test_stage10.Stage10Tests.test_cumulant_dense_and_grouped_derivatives) ... ok
+test_exact_maturity_and_max_lift_greeks (test_stage10.Stage10Tests.test_exact_maturity_and_max_lift_greeks) ... ok
+test_geometric_correct_convexity_and_cap (test_stage10.Stage10Tests.test_geometric_correct_convexity_and_cap) ... ok
+test_raw_values_and_derivatives_all_cases (test_stage10.Stage10Tests.test_raw_values_and_derivatives_all_cases) ... ok
+test_separation_soft_dual (test_stage10.Stage10Tests.test_separation_soft_dual) ... ok
+test_space_time_manufactured (test_stage10.Stage10Tests.test_space_time_manufactured) ... ok
+test_sparse_asset_anchors_generator (test_stage10.Stage10Tests.test_sparse_asset_anchors_generator) ... ok
+test_coverage_normalization_and_derivative (test_stage11.Stage11Tests.test_coverage_normalization_and_derivative) ... ok
+test_diverse (test_stage11.Stage11Tests.test_diverse) ... ok
+test_f2_transformed_not_diagonal_gamma (test_stage11.Stage11Tests.test_f2_transformed_not_diagonal_gamma) ... ok
+test_global_exact_quadratic_caps (test_stage11.Stage11Tests.test_global_exact_quadratic_caps) ... ok
+test_line_min (test_stage11.Stage11Tests.test_line_min) ... ok
+test_local_cap_and_score (test_stage11.Stage11Tests.test_local_cap_and_score) ... ok
+test_max_step_exact (test_stage11.Stage11Tests.test_max_step_exact) ... ok
+test_price_repair (test_stage11.Stage11Tests.test_price_repair) ... ok
+test_price_zero_matches_stage10_trace (test_stage11.Stage11Tests.test_price_zero_matches_stage10_trace) ... ok
+unittest.case.FunctionTestCase (test_zero_factor_and_covariance) ... ok
+unittest.case.FunctionTestCase (test_finite_factor_full_residual) ... ok
+unittest.case.FunctionTestCase (test_analytic_proxy_greeks) ... ok
+unittest.case.FunctionTestCase (test_scaled_cache_exact_log_polynomial) ... ok
+unittest.case.FunctionTestCase (test_actual_cache_audit) ... ok
+unittest.case.FunctionTestCase (test_recovery_exact_continuity) ... ok
+unittest.case.FunctionTestCase (test_density_ratio_against_scipy) ... ok
+unittest.case.FunctionTestCase (test_constant_signed_duhamel) ... ok
+unittest.case.FunctionTestCase (test_budget_selection_limits) ... ok
+test_actual_slab_map_scalar (test_stage13.TestStage13.test_actual_slab_map_scalar) ... ok
+test_constant_protection_multi_law (test_stage13.TestStage13.test_constant_protection_multi_law) ... ok
+test_continuous_manufactured_recovery (test_stage13.TestStage13.test_continuous_manufactured_recovery) ... ok
+test_decreasing_norm_can_accept_full (test_stage13.TestStage13.test_decreasing_norm_can_accept_full) ... ok
+test_diagnostic_known_transfer (test_stage13.TestStage13.test_diagnostic_known_transfer) ... ok
+test_doptimal_unique_reproducible (test_stage13.TestStage13.test_doptimal_unique_reproducible) ... ok
+test_exact_constant_complement_rank (test_stage13.TestStage13.test_exact_constant_complement_rank) ... ok
+test_graph_norm (test_stage13.TestStage13.test_graph_norm) ... ok
+test_proposals_respect_model (test_stage13.TestStage13.test_proposals_respect_model) ... ok
+test_quadratic_budget (test_stage13.TestStage13.test_quadratic_budget) ... ok
+test_screen_rejects_unseen_operator_mode (test_stage13.TestStage13.test_screen_rejects_unseen_operator_mode) ... ok
+test_zero_residual (test_stage13.TestStage13.test_zero_residual) ... ok
+test_all_intervals_catch_hidden_transient (test_stage14.Stage14Tests.test_all_intervals_catch_hidden_transient) ... ok
+test_causal_gate_exact_interval_control (test_stage14.Stage14Tests.test_causal_gate_exact_interval_control) ... ok
+test_causal_gate_leaves_safe_operator_alone (test_stage14.Stage14Tests.test_causal_gate_leaves_safe_operator_alone) ... ok
+test_early_rejection (test_stage14.Stage14Tests.test_early_rejection) ... ok
+test_endpoint_lift_is_minimum_residual_coordinate (test_stage14.Stage14Tests.test_endpoint_lift_is_minimum_residual_coordinate) ... ok
+test_gate_actual_affine_slope (test_stage14.Stage14Tests.test_gate_actual_affine_slope) ... ok
+test_guard_repair_preserves_all_endpoints (test_stage14.Stage14Tests.test_guard_repair_preserves_all_endpoints) ... ok
+test_identity_gate_preserves_consistent_response (test_stage14.Stage14Tests.test_identity_gate_preserves_consistent_response) ... ok
+test_no_amplification_increase_when_gate_passes (test_stage14.Stage14Tests.test_no_amplification_increase_when_gate_passes) ... ok
+test_rescaled_product_overflow_safe (test_stage14.Stage14Tests.test_rescaled_product_overflow_safe) ... ok
+test_stabilizes_unstable_manufactured_operator (test_stage14.Stage14Tests.test_stabilizes_unstable_manufactured_operator) ... ok
+test_exact_fifth_order_removal (test_stage15.Stage15Tests.test_exact_fifth_order_removal) ... ok
+test_free_update_equals_original (test_stage15.Stage15Tests.test_free_update_equals_original) ... ok
+test_full_span_matches_inherited (test_stage15.Stage15Tests.test_full_span_matches_inherited) ... ok
+test_lean_rank_and_anchor_removal (test_stage15.Stage15Tests.test_lean_rank_and_anchor_removal) ... ok
+test_scalar_forcing_and_continuity (test_stage15.Stage15Tests.test_scalar_forcing_and_continuity) ... ok
+test_source_and_payoff_are_separate (test_stage15.Stage15Tests.test_source_and_payoff_are_separate) ... ok
+test_duhamel_exponential (test_stage16.TestManuscriptIdentities.test_duhamel_exponential) ... ok
+test_gaussian_domination_maximizer (test_stage16.TestManuscriptIdentities.test_gaussian_domination_maximizer) ... ok
+test_projection_decomposition (test_stage16.TestManuscriptIdentities.test_projection_decomposition) ... ok
+test_sign_aligned_conditioning (test_stage16.TestManuscriptIdentities.test_sign_aligned_conditioning) ... ok
+test_local_maturity_bound (test_stage17.Stage17Tests.test_local_maturity_bound) ... ok
+test_max_finite_mixture_trace (test_stage17.Stage17Tests.test_max_finite_mixture_trace) ... ok
+test_mesh_exact_nested (test_stage17.Stage17Tests.test_mesh_exact_nested) ... ok
+test_nested_stratified_rows (test_stage17.Stage17Tests.test_nested_stratified_rows) ... ok
+test_transfer_matches_single_slab_solve (test_stage17.Stage17Tests.test_transfer_matches_single_slab_solve) ... ok
+test_all_operator_columns (test_stage4.Stage4Tests.test_all_operator_columns) ... ok
+test_chunk_invariance (test_stage4.Stage4Tests.test_chunk_invariance) ... ok
+test_conditional_rqmc (test_stage4.Stage4Tests.test_conditional_rqmc) ... ok
+test_derivative_of_enrichment_parameter (test_stage4.Stage4Tests.test_derivative_of_enrichment_parameter) ... ok
+test_moment_and_switch_differentiation (test_stage4.Stage4Tests.test_moment_and_switch_differentiation) ... ok
+test_original_payoff_columns_preserved (test_stage4.Stage4Tests.test_original_payoff_columns_preserved) ... ok
+test_density_domination (test_stage5.Stage5Tests.test_density_domination) ... ok
+test_exact_interface_root (test_stage5.Stage5Tests.test_exact_interface_root) ... ok
+test_importance_weighting (test_stage5.Stage5Tests.test_importance_weighting) ... ok
+test_nonuniform_continuity_and_reuse (test_stage5.Stage5Tests.test_nonuniform_continuity_and_reuse) ... ok
+test_sample_positivity (test_stage5.Stage5Tests.test_sample_positivity) ... ok
+test_uniform_identical (test_stage5.Stage5Tests.test_uniform_identical) ... ok
+test_benchmark_hash (test_stage6.Stage6Tests.test_benchmark_hash) ... ok
+test_connected_graph_counts (test_stage6.Stage6Tests.test_connected_graph_counts) ... ok
+test_dense_cap_dimension16 (test_stage6.Stage6Tests.test_dense_cap_dimension16) ... ok
+test_exact_scalar_and_joint_cumulants (test_stage6.Stage6Tests.test_exact_scalar_and_joint_cumulants) ... ok
+test_feature_operator_actions (test_stage6.Stage6Tests.test_feature_operator_actions) ... ok
+test_inverse_recurrence (test_stage6.Stage6Tests.test_inverse_recurrence) ... ok
+test_projection_gap_identity (test_stage6.Stage6Tests.test_projection_gap_identity) ... ok
+test_bank_exact_regression (test_stage7.Stage7Tests.test_bank_exact_regression) ... ok
+test_collective_decomposition_and_price (test_stage7.Stage7Tests.test_collective_decomposition_and_price) ... ok
+test_collective_greeks_common_path_fd (test_stage7.Stage7Tests.test_collective_greeks_common_path_fd) ... ok
+test_dual_surrogate_bank (test_stage7.Stage7Tests.test_dual_surrogate_bank) ... ok
+test_fast_switch_exact_same_order (test_stage7.Stage7Tests.test_fast_switch_exact_same_order) ... ok
+test_geometric_greeks_fd (test_stage7.Stage7Tests.test_geometric_greeks_fd) ... ok
+test_grouped_exact_cumulants (test_stage7.Stage7Tests.test_grouped_exact_cumulants) ... ok
+test_high_dim_and_ar1_guard (test_stage7.Stage7Tests.test_high_dim_and_ar1_guard) ... ok
+test_max_greek_independent_fd (test_stage7.Stage7Tests.test_max_greek_independent_fd) ... ok
+test_signed_greek_sign_and_fd (test_stage7.Stage7Tests.test_signed_greek_sign_and_fd) ... ok
+test_space_time_selection_score (test_stage7.Stage7Tests.test_space_time_selection_score) ... ok
+test_adaptation_convex_pilot (test_stage8.Stage8Tests.test_adaptation_convex_pilot) ... ok
+test_analytic_lift_greeks (test_stage8.Stage8Tests.test_analytic_lift_greeks) ... ok
+test_forced_polynomial_exact_and_continuity (test_stage8.Stage8Tests.test_forced_polynomial_exact_and_continuity) ... ok
+test_lift_maturity_and_residual (test_stage8.Stage8Tests.test_lift_maturity_and_residual) ... ok
+test_local_max_quadrature (test_stage8.Stage8Tests.test_local_max_quadrature) ... ok
+test_mesh_and_uniform_identity (test_stage8.Stage8Tests.test_mesh_and_uniform_identity) ... ok
+test_mixture_exact_ratios_and_allocation (test_stage8.Stage8Tests.test_mixture_exact_ratios_and_allocation) ... ok
+test_source_inverse_features_finite (test_stage8.Stage8Tests.test_source_inverse_features_finite) ... ok
+test_weighted_gaussian_moments (test_stage8.Stage8Tests.test_weighted_gaussian_moments) ... ok
+test_bounds_maturity_and_direct (test_stage9.Stage9Tests.test_bounds_maturity_and_direct) ... ok
+test_constant_direction (test_stage9.Stage9Tests.test_constant_direction) ... ok
+test_constrained_manufactured (test_stage9.Stage9Tests.test_constrained_manufactured) ... ok
+test_perturbation_residual (test_stage9.Stage9Tests.test_perturbation_residual) ... ok
+test_proxy_greeks_fd (test_stage9.Stage9Tests.test_proxy_greeks_fd) ... ok
+test_proxy_maturity_and_independent_price (test_stage9.Stage9Tests.test_proxy_maturity_and_independent_price) ... ok
+test_proxy_original_generator_residual (test_stage9.Stage9Tests.test_proxy_original_generator_residual) ... ok
+test_ridge_forced_identity (test_stage9.Stage9Tests.test_ridge_forced_identity) ... ok
+test_shrunk_proposal (test_stage9.Stage9Tests.test_shrunk_proposal) ... ok
+test_stress_winner_and_strike (test_stage9.Stage9Tests.test_stress_winner_and_strike) ... ok
+test_unconstrained_identity (test_stage9.Stage9Tests.test_unconstrained_identity) ... ok
+test_whitened_projection (test_stage9.Stage9Tests.test_whitened_projection) ... ok
+
+----------------------------------------------------------------------
+Ran 123 tests in 22.315s
+
+OK
+F1 maximum column-scaled FD disagreement 5.470545553123617e-08
+F2 maximum column-scaled FD disagreement 4.167168314796135e-07
+F3 maximum column-scaled FD disagreement 7.091472548071413e-08
+F4 maximum column-scaled FD disagreement 9.941041272621022e-08
+F5 maximum column-scaled FD disagreement 1.168537429343403e-07
+moment/switch F3 1.8245132038921343e-07
+moment/switch F5 1.6289796981802488e-07
+moment/switch F4 7.822586102903042e-09
+moment/switch F4 6.080979943464872e-09
+F5 generator finite difference discrepancy 8.261572406102922e-08
+F4 generator finite difference discrepancy 1.5568310592149396e-07
+EXIT: 0

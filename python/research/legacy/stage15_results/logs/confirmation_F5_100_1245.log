@@ -1,0 +1,7 @@
+F5_d100_1245 fixed_full 45 6.5
+F5_d100_1245 fixed_transport 45 7.1
+F5_d100_1245 adaptive_full 45 7.9
+F5_d100_1245 adaptive_transport 45 8.4
+F5_d100_1245 fixed_lean 16 8.6
+F5_d100_1245 predictions frozen
+F5_d100_1245 DONE 92.5 [('fixed_full', '0.000883'), ('fixed_transport', '0.000927'), ('adaptive_full', '0.000948'), ('adaptive_transport', '0.000862'), ('fixed_lean', '0.0083')]

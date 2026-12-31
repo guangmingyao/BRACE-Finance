@@ -1,0 +1,27 @@
+test_covariance_and_payoffs (test_stage1.Stage1Tests.test_covariance_and_payoffs) ... ok
+test_fd_1d (test_stage1.Stage1Tests.test_fd_1d) ... ok
+test_gaussian_reference (test_stage1.Stage1Tests.test_gaussian_reference) ... ok
+test_max_reference (test_stage1.Stage1Tests.test_max_reference) ... ok
+test_one_dimensional_formula (test_stage1.Stage1Tests.test_one_dimensional_formula) ... ok
+test_operator (test_stage1.Stage1Tests.test_operator) ... ok
+test_payoff_probe_operator (test_stage1.Stage1Tests.test_payoff_probe_operator) ... ok
+test_all_operator_columns (test_stage4.Stage4Tests.test_all_operator_columns) ... ok
+test_chunk_invariance (test_stage4.Stage4Tests.test_chunk_invariance) ... ok
+test_conditional_rqmc (test_stage4.Stage4Tests.test_conditional_rqmc) ... ok
+test_derivative_of_enrichment_parameter (test_stage4.Stage4Tests.test_derivative_of_enrichment_parameter) ... ok
+test_moment_and_switch_differentiation (test_stage4.Stage4Tests.test_moment_and_switch_differentiation) ... ok
+test_original_payoff_columns_preserved (test_stage4.Stage4Tests.test_original_payoff_columns_preserved) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 1.526s
+
+OK
+F1 maximum column-scaled FD disagreement 5.470545553123617e-08
+F2 maximum column-scaled FD disagreement 4.167168314796135e-07
+F3 maximum column-scaled FD disagreement 7.091472548071413e-08
+F4 maximum column-scaled FD disagreement 9.941041272621022e-08
+F5 maximum column-scaled FD disagreement 1.168537429343403e-07
+moment/switch F3 1.8245132038921343e-07
+moment/switch F5 1.6289796981802488e-07
+moment/switch F4 7.822586102903042e-09
+moment/switch F4 6.080979943464872e-09

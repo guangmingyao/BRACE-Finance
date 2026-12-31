@@ -1,0 +1,3 @@
+PASS: 150 rows, 30 complete paired workloads, 50 comparison groups; all numerical metrics recomputed from saved arrays; all BRACE replays passed.
+PASS: six LaTeX table files passed structural checks (matching column counts, table delimiters, math-mode pairs).
+The standalone TeX render could not be completed in this session: pdflatex.fmt was unavailable and the cached Tectonic invocation was stopped. Compile the supplied insertions in the manuscript Overleaf environment.

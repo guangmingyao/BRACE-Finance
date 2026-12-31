@@ -1,0 +1,1 @@
+PASS: 150 rows, 30 complete paired workloads, 50 comparison groups; all numerical metrics recomputed from saved arrays; all BRACE replays passed.

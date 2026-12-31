@@ -1,0 +1,503 @@
+[
+  {
+    "kind": "figure",
+    "number": 1,
+    "file": "figures/figure_01.tex",
+    "labels": [
+      "fig:brace_finance_framework"
+    ],
+    "source": "main.tex",
+    "assets": [
+      "figures/BRACE_Finance_flowchart.pdf"
+    ]
+  },
+  {
+    "kind": "figure",
+    "number": 2,
+    "file": "figures/figure_02.tex",
+    "labels": [
+      "fig:f1solution20"
+    ],
+    "source": "example_F1.tex",
+    "assets": [
+      "figures/solution_F1_20.pdf"
+    ]
+  },
+  {
+    "kind": "figure",
+    "number": 3,
+    "file": "figures/figure_03.tex",
+    "labels": [
+      "fig:f1_temporal_refinement"
+    ],
+    "source": "example_F1.tex",
+    "assets": [
+      "figures/F1_temporal_refinement.pdf"
+    ]
+  },
+  {
+    "kind": "figure",
+    "number": 4,
+    "file": "figures/figure_04.tex",
+    "labels": [
+      "fig:f2solution20"
+    ],
+    "source": "example_F2.tex",
+    "assets": [
+      "figures/solution_F2_20.pdf"
+    ]
+  },
+  {
+    "kind": "figure",
+    "number": 5,
+    "file": "figures/figure_05.tex",
+    "labels": [
+      "fig:f3solution20"
+    ],
+    "source": "example_F3.tex",
+    "assets": [
+      "figures/solution_F3_20.pdf"
+    ]
+  },
+  {
+    "kind": "figure",
+    "number": 6,
+    "file": "figures/figure_06.tex",
+    "labels": [
+      "fig:f5solution20"
+    ],
+    "source": "example_F4.tex",
+    "assets": [
+      "figures/solution_F5_20.pdf"
+    ]
+  },
+  {
+    "kind": "figure",
+    "number": 7,
+    "file": "figures/figure_07.tex",
+    "labels": [
+      "fig:stab17"
+    ],
+    "source": "example_F4.tex",
+    "assets": [
+      "figures/stability17.pdf"
+    ]
+  },
+  {
+    "kind": "figure",
+    "number": 8,
+    "file": "figures/figure_08.tex",
+    "labels": [
+      "fig:fresh18"
+    ],
+    "source": "example_F4.tex",
+    "assets": [
+      "figures/fresh18.pdf"
+    ]
+  },
+  {
+    "kind": "figure",
+    "number": 9,
+    "file": "figures/figure_09.tex",
+    "labels": [
+      "fig:obj18"
+    ],
+    "source": "example_F4.tex",
+    "assets": [
+      "figures/objective18.pdf"
+    ]
+  },
+  {
+    "kind": "figure",
+    "number": 10,
+    "file": "figures/figure_10.tex",
+    "labels": [
+      "fig:cost15"
+    ],
+    "source": "example_F4.tex",
+    "assets": [
+      "figures/cost_comparison.pdf"
+    ]
+  },
+  {
+    "kind": "figure",
+    "number": 11,
+    "file": "figures/figure_11.tex",
+    "labels": [
+      "fig:reuse22"
+    ],
+    "source": "example_F4.tex",
+    "assets": [
+      "figures/reuse22.pdf"
+    ]
+  },
+  {
+    "kind": "figure",
+    "number": 12,
+    "file": "figures/figure_12.tex",
+    "labels": [
+      "fig:f4solution20"
+    ],
+    "source": "example_F5.tex",
+    "assets": [
+      "figures/solution_F4_20.pdf"
+    ]
+  },
+  {
+    "kind": "table",
+    "number": 1,
+    "file": "tables/table_01.tex",
+    "labels": [
+      "tab:payoffs"
+    ],
+    "source": "governing_problem20.tex",
+    "assets": []
+  },
+  {
+    "kind": "table",
+    "number": 2,
+    "file": "tables/table_02.tex",
+    "labels": [
+      "tab:experimental_cohorts"
+    ],
+    "source": "main.tex",
+    "assets": []
+  },
+  {
+    "kind": "table",
+    "number": 3,
+    "file": "tables/table_03.tex",
+    "labels": [
+      "tab:resolution_parameters"
+    ],
+    "source": "main.tex",
+    "assets": []
+  },
+  {
+    "kind": "table",
+    "number": 4,
+    "file": "tables/table_04.tex",
+    "labels": [
+      "tab:final_serial_all"
+    ],
+    "source": "main.tex",
+    "assets": []
+  },
+  {
+    "kind": "table",
+    "source": "main.tex",
+    "labels": [
+      "tab:lift_only"
+    ],
+    "number": 5,
+    "file": "tables/table_05.tex"
+  },
+  {
+    "kind": "table",
+    "number": 6,
+    "file": "tables/table_06.tex",
+    "labels": [
+      "tab:balanced_F1",
+      "tab:newseeds_F1"
+    ],
+    "source": "example_F1.tex",
+    "assets": []
+  },
+  {
+    "kind": "table",
+    "number": 7,
+    "file": "tables/table_07.tex",
+    "labels": [
+      "tab:temporal_rates_F1"
+    ],
+    "source": "example_F1.tex",
+    "assets": []
+  },
+  {
+    "kind": "table",
+    "number": 8,
+    "file": "tables/table_08.tex",
+    "labels": [
+      "tab:balanced_F2",
+      "tab:newseeds_F2"
+    ],
+    "source": "example_F2.tex",
+    "assets": []
+  },
+  {
+    "kind": "table",
+    "number": 9,
+    "file": "tables/table_09.tex",
+    "labels": [
+      "tab:balanced_F3"
+    ],
+    "source": "example_F3.tex",
+    "assets": []
+  },
+  {
+    "kind": "table",
+    "number": 10,
+    "file": "tables/table_10.tex",
+    "labels": [
+      "tab:comparison_F3_500D"
+    ],
+    "source": "example_F3.tex",
+    "assets": []
+  },
+  {
+    "kind": "table",
+    "number": 11,
+    "file": "tables/table_11.tex",
+    "labels": [
+      "tab:f3_financial_robustness"
+    ],
+    "source": "example_F3.tex",
+    "assets": []
+  },
+  {
+    "kind": "table",
+    "number": 12,
+    "file": "tables/table_12.tex",
+    "labels": [
+      "tab:poly_F3"
+    ],
+    "source": "example_F3.tex",
+    "assets": []
+  },
+  {
+    "kind": "table",
+    "number": 13,
+    "file": "tables/table_13.tex",
+    "labels": [
+      "tab:ranks_F5",
+      "tab:main_F5",
+      "tab:primary_seeds_F5"
+    ],
+    "source": "example_F4.tex",
+    "assets": []
+  },
+  {
+    "kind": "table",
+    "number": 14,
+    "file": "tables/table_14.tex",
+    "labels": [
+      "tab:projection_F5"
+    ],
+    "source": "example_F4.tex",
+    "assets": []
+  },
+  {
+    "kind": "table",
+    "number": 15,
+    "file": "tables/table_15.tex",
+    "labels": [
+      "tab:abl_F5"
+    ],
+    "source": "example_F4.tex",
+    "assets": []
+  },
+  {
+    "kind": "table",
+    "number": 16,
+    "file": "tables/table_16.tex",
+    "labels": [
+      "tab:stress_primary_F5"
+    ],
+    "source": "example_F4.tex",
+    "assets": []
+  },
+  {
+    "kind": "table",
+    "number": 17,
+    "file": "tables/table_17.tex",
+    "labels": [
+      "tab:greeks_F5"
+    ],
+    "source": "example_F4.tex",
+    "assets": []
+  },
+  {
+    "kind": "table",
+    "number": 18,
+    "file": "tables/table_18.tex",
+    "labels": [
+      "tab:fresh"
+    ],
+    "source": "example_F4.tex",
+    "assets": []
+  },
+  {
+    "kind": "table",
+    "number": 19,
+    "file": "tables/table_19.tex",
+    "labels": [
+      "tab:res_F5"
+    ],
+    "source": "example_F4.tex",
+    "assets": []
+  },
+  {
+    "kind": "table",
+    "number": 20,
+    "file": "tables/table_20.tex",
+    "labels": [
+      "tab:rank_F5"
+    ],
+    "source": "example_F4.tex",
+    "assets": []
+  },
+  {
+    "kind": "table",
+    "number": 21,
+    "file": "tables/table_21.tex",
+    "labels": [
+      "tab:trans17"
+    ],
+    "source": "example_F4.tex",
+    "assets": []
+  },
+  {
+    "kind": "table",
+    "number": 22,
+    "file": "tables/table_22.tex",
+    "labels": [
+      "tab:probes17"
+    ],
+    "source": "example_F4.tex",
+    "assets": []
+  },
+  {
+    "kind": "table",
+    "number": 23,
+    "file": "tables/table_23.tex",
+    "labels": [
+      "tab:fresh18"
+    ],
+    "source": "example_F4.tex",
+    "assets": []
+  },
+  {
+    "kind": "table",
+    "number": 24,
+    "file": "tables/table_24.tex",
+    "labels": [
+      "tab:gains18"
+    ],
+    "source": "example_F4.tex",
+    "assets": []
+  },
+  {
+    "kind": "table",
+    "number": 25,
+    "file": "tables/table_25.tex",
+    "labels": [
+      "tab:near18"
+    ],
+    "source": "example_F4.tex",
+    "assets": []
+  },
+  {
+    "kind": "table",
+    "number": 26,
+    "file": "tables/table_26.tex",
+    "labels": [
+      "tab:compf517"
+    ],
+    "source": "example_F4.tex",
+    "assets": []
+  },
+  {
+    "kind": "table",
+    "number": 27,
+    "file": "tables/table_27.tex",
+    "labels": [
+      "tab:serial18"
+    ],
+    "source": "example_F4.tex",
+    "assets": []
+  },
+  {
+    "kind": "table",
+    "number": 28,
+    "file": "tables/table_28.tex",
+    "labels": [
+      "tab:poly_F5"
+    ],
+    "source": "example_F4.tex",
+    "assets": []
+  },
+  {
+    "kind": "table",
+    "number": 29,
+    "file": "tables/table_29.tex",
+    "labels": [
+      "tab:reuse22"
+    ],
+    "source": "example_F4.tex",
+    "assets": []
+  },
+  {
+    "kind": "table",
+    "number": 30,
+    "file": "tables/table_30.tex",
+    "labels": [
+      "tab:main_F4",
+      "tab:ranks_F4",
+      "tab:primary_seeds_F4",
+      "tab:projection_F4",
+      "tab:stress_primary_F4"
+    ],
+    "source": "example_F5.tex",
+    "assets": []
+  },
+  {
+    "kind": "table",
+    "number": 31,
+    "file": "tables/table_31.tex",
+    "labels": [
+      "tab:abl_F4"
+    ],
+    "source": "example_F5.tex",
+    "assets": []
+  },
+  {
+    "kind": "table",
+    "number": 32,
+    "file": "tables/table_32.tex",
+    "labels": [
+      "tab:greeks_F4"
+    ],
+    "source": "example_F5.tex",
+    "assets": []
+  },
+  {
+    "kind": "table",
+    "number": 33,
+    "file": "tables/table_33.tex",
+    "labels": [
+      "tab:rank_F5_2"
+    ],
+    "source": "example_F5.tex",
+    "assets": []
+  },
+  {
+    "kind": "table",
+    "number": 34,
+    "file": "tables/table_34.tex",
+    "labels": [
+      "tab:rows_F5"
+    ],
+    "source": "example_F5.tex",
+    "assets": []
+  },
+  {
+    "kind": "table",
+    "number": 35,
+    "file": "tables/table_35.tex",
+    "labels": [
+      "tab:compf417"
+    ],
+    "source": "example_F5.tex",
+    "assets": []
+  }
+]

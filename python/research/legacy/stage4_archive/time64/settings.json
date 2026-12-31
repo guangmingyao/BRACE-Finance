@@ -1,0 +1,50 @@
+{
+  "cases": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5"
+  ],
+  "dims": [
+    1,
+    8
+  ],
+  "correlations": [
+    "equicorrelation"
+  ],
+  "seeds": [
+    42
+  ],
+  "banks": [
+    "union"
+  ],
+  "ranks": [
+    32
+  ],
+  "points": 4096,
+  "validation": 256,
+  "time_degree": 6,
+  "slabs": 64,
+  "shifted": false,
+  "reference_power": 12,
+  "scrambles": 8,
+  "reference_archive": "reference_archive",
+  "output": "results/time64",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "python": "3.12.16",
+  "eps": [
+    0.0025,
+    0.01,
+    0.04
+  ],
+  "scales": [
+    0.001,
+    0.004,
+    0.016,
+    0.064,
+    0.25,
+    1.0
+  ]
+}

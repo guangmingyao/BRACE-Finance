@@ -1,0 +1,42 @@
+\paragraph{Sensitivity to financial parameters.}
+To assess the effects of varying the financial model, we consider six variants of the eight-dimensional arithmetic basket. Starting from the baseline model, we change the normalized strike, multiply all volatilities by a common factor, or change the common off-diagonal correlation, one parameter at a time. The reduced spatial space and temporal coefficients are reconstructed independently for each model, with all numerical parameters held fixed. The three validation seeds are used in each configuration.
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\caption{Financial-parameter sensitivity of F3 in 8D for three matched seeds per configuration. Errors are relative RMS values; projection, recovery and reference uncertainty are medians. Only the stated parameter is varied from the baseline.}
+\label{tab:f3_financial_robustness}
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+Variation & Median price & Worst price & Projection & Recovery & Ref. uncert.\\
+\midrule
+Baseline & $2.17\times10^{-5}$ & $2.33\times10^{-5}$ & $1.08\times10^{-5}$ & $1.88\times10^{-5}$ & $5.67\times10^{-7}$ \\
+$K=0.8$ & $1.26\times10^{-5}$ & $9.37\times10^{-5}$ & $3.11\times10^{-6}$ & $1.24\times10^{-5}$ & $4.10\times10^{-7}$ \\
+$K=1.2$ & $4.42\times10^{-5}$ & $4.80\times10^{-5}$ & $1.59\times10^{-5}$ & $4.13\times10^{-5}$ & $9.49\times10^{-7}$ \\
+$0.75\sigma_i$ & $1.42\times10^{-5}$ & $1.51\times10^{-5}$ & $6.29\times10^{-6}$ & $1.25\times10^{-5}$ & $3.81\times10^{-7}$ \\
+$1.25\sigma_i$ & $3.18\times10^{-5}$ & $5.87\times10^{-5}$ & $1.18\times10^{-5}$ & $2.95\times10^{-5}$ & $8.31\times10^{-7}$ \\
+$\rho_{ij}=0.10\ (i\ne j)$ & $1.73\times10^{-5}$ & $1.83\times10^{-5}$ & $9.10\times10^{-6}$ & $1.37\times10^{-5}$ & $7.77\times10^{-7}$ \\
+$\rho_{ij}=0.70\ (i\ne j)$ & $2.62\times10^{-5}$ & $4.59\times10^{-5}$ & $9.95\times10^{-6}$ & $2.43\times10^{-5}$ & $9.28\times10^{-7}$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The median ordinary-grid pricing errors in Table~\ref{tab:f3_financial_robustness}
+range from $1.26\times10^{-5}$ to $4.42\times10^{-5}$, while the final spatial
+rank remains 53 in every trial. The higher strike and increased volatility
+or correlation give larger median errors than the baseline. In all seven
+configurations, the median projection error is smaller than the median recovery
+error. In particular, decreasing the strike to $0.8$ gives a small median
+projection error but a relatively large worst-seed pricing error of
+$9.37\times10^{-5}$, indicating the continuing importance of reliable residual
+recovery. The median narrow-interface errors range from $3.13\times10^{-5}$
+to $7.79\times10^{-5}$. Although these results demonstrate satisfactory accuracy
+over the selected model variants, they do not establish accuracy for arbitrary
+financial parameters or covariance structures. The numerical reference
+uncertainties are estimated from the independent scrambles.
+
+% Suggested addition to Discussion and conclusions:
+% In the eight-dimensional arithmetic basket, individual variations of strike,
+% volatility and common correlation retain median relative pricing errors of
+% order $10^{-5}$ at the same spatial rank. The largest observed error occurs
+% for one lower-strike trial and is primarily attributable to residual recovery,
+% rather than an inadequate spatial span.

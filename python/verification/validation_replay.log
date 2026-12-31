@@ -1,0 +1,26 @@
+verified F1_d1_31021
+verified F1_d1_31031
+verified F1_d1_31041
+verified F2_d8_31021
+verified F2_d8_31031
+verified F2_d8_31041
+verified F2_d100_31021
+verified F2_d100_31031
+verified F2_d100_31041
+verified F3_d8_31021
+verified F3_d8_31031
+verified F3_d8_31041
+verified F3_d100_31021
+verified F3_d100_31031
+verified F3_d100_31041
+{
+  "trials": 15,
+  "fits": 30,
+  "objective_pairs": 15,
+  "exact_maturity_max": 0.0,
+  "continuity_max": 2.710505431213761e-20,
+  "price_replay_max": 0.0,
+  "reference_subset_checks": 12,
+  "slices_checked": 5,
+  "max_pythagorean_defect": 2.231319702361792e-22
+}

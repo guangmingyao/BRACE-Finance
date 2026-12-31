@@ -1,0 +1,99 @@
+{
+  "primary_cases": [
+    [
+      "F4",
+      8
+    ],
+    [
+      "F5",
+      8
+    ],
+    [
+      "F5",
+      50
+    ],
+    [
+      "F5",
+      100
+    ]
+  ],
+  "fresh_seeds": [
+    644,
+    744,
+    844
+  ],
+  "regression": [
+    [
+      "F1",
+      1
+    ],
+    [
+      "F2",
+      8
+    ],
+    [
+      "F3",
+      8
+    ]
+  ],
+  "regression_seed": 644,
+  "design": "Stage13 uniform, fixed interface, adaptive, unchanged count and raw bank; no raw/final screening",
+  "basis_rank_cap": "37+2*anchors",
+  "recovery_rows": 1024,
+  "space_time": "same dyadic 60 slabs, degree 6, full original-generator residual",
+  "gate_metric": "whitened finite recovery-design graph, gamma=.03",
+  "all_interval_limit": 10.0,
+  "candidate_singular_caps": [
+    "identity",
+    4,
+    2,
+    1.5,
+    1.2,
+    1.05,
+    1.0
+  ],
+  "modes": {
+    "uniform": [
+      "free",
+      "gate",
+      "hom_gate"
+    ],
+    "petrov": [
+      "free",
+      "gate"
+    ],
+    "fixed": [
+      "free"
+    ],
+    "adaptive": [
+      "free",
+      "gate",
+      "gate_budget"
+    ]
+  },
+  "petrov": "uniform basis, fixed-interface test states, same count; charge union of distinct bank evaluations",
+  "endpoint_budget": "guard update in nullspace of endpoint map; per-stratum residual <=1.1 times gated continuation with same incoming state",
+  "preflight": "Stage13 fixed thresholds replay on fresh seeds using uniform/fixed/adaptive free; if none eligible flag no candidate; second policy allows Petrov and gated methods with all-interval bound",
+  "reference": "Stage13 matched quadrature/RQMC ladder; independent validation and two transported audits",
+  "note": "frozen prior to fresh price runs; stability gate computed from homogeneous map only; no true prices used. A failed gate or repair is reported.",
+  "preflight_common_order": [
+    "uniform_free",
+    "fixed_free",
+    "adaptive_free"
+  ],
+  "new_policy_order": [
+    "uniform_free",
+    "uniform_gate",
+    "petrov_free",
+    "petrov_gate",
+    "fixed_free",
+    "adaptive_free",
+    "adaptive_gate"
+  ],
+  "new_policy_criteria": {
+    "calibration_graph_peak_max": 8.0,
+    "interval_log10_max": 1.0,
+    "interior_step_norm_max": 10.0
+  },
+  "policy_scope": "Common-candidate replay of Stage13 thresholds; new policy uses graph and finite slab diagnostics only, no reference prices. Flag if no candidate. Conservative sequential cost."
+}

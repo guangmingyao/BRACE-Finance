@@ -1,0 +1,24 @@
+\begin{table}[!htbp]
+\centering
+\small
+\caption{Standardized timing and pricing discrepancy for F3. Three matched seeds per dimension; 320 positive-time price queries per seed. Median relative RMS reference uncertainty (8D: $5.63\times10^{-7}$, 100D: $6.35\times10^{-7}$, 500D: $1.16\times10^{-6}$). Finite numerical reference uncertainties are not error certificates.}
+\label{tab:final_serial_F3}
+\begin{tabular}{@{}rlccrrr@{}}
+\toprule
+$d$ & Method & Median RMS & Worst RMS & Setup (s) & Eval. (s) & Total (s) \\
+\midrule
+8 & BRACE fixed & $2.10\times10^{-5}$ & $2.82\times10^{-5}$ & 3.253 & 0.068 & 3.320 \\
+8 & Polynomial PDE  $p=3$ & $8.39\times10^{-2}$ & $8.90\times10^{-2}$ & 0.149 & 0.001 & 0.150 \\
+8 & Polynomial PDE  $p=4$ & $5.14\times10^{-2}$ & $5.42\times10^{-2}$ & 0.661 & 0.003 & 0.665 \\
+8 & Polynomial PDE  $p=5$ & $5.80\times10^{-2}$ & $6.87\times10^{-2}$ & 3.241 & 0.007 & 3.247 \\
+8 & Conditional RQMC $2^{12}\times4$ & $7.29\times10^{-6}$ & $9.26\times10^{-6}$ & $0$ & 0.345 & 0.345 \\
+8 & Conditional RQMC $2^{14}\times4$ & $2.04\times10^{-6}$ & $4.00\times10^{-6}$ & $0$ & 1.813 & 1.813 \\
+100 & BRACE fixed & $1.24\times10^{-5}$ & $1.33\times10^{-5}$ & 4.074 & 0.128 & 4.193 \\
+100 & Conditional RQMC $2^{12}\times4$ & $9.69\times10^{-6}$ & $1.66\times10^{-5}$ & $0$ & 0.836 & 0.836 \\
+100 & Conditional RQMC $2^{14}\times4$ & $2.62\times10^{-6}$ & $2.92\times10^{-6}$ & $0$ & 3.294 & 3.294 \\
+500 & BRACE fixed & $1.03\times10^{-5}$ & $1.32\times10^{-5}$ & 24.694 & 1.556 & 26.687 \\
+500 & Conditional RQMC $2^{12}\times4$ & $1.74\times10^{-5}$ & $1.80\times10^{-5}$ & $0$ & 4.296 & 4.296 \\
+500 & Conditional RQMC $2^{14}\times4$ & $3.11\times10^{-6}$ & $4.52\times10^{-6}$ & $0$ & 18.969 & 18.969 \\
+\bottomrule
+\end{tabular}
+\end{table}

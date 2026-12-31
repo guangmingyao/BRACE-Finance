@@ -1,0 +1,4 @@
+F3  8D 42 union_direct_64           r= 39 err=0.00017879 proj=0.00013109 init=0.00010206 res=0.00069519
+F3  8D 42 moment-union_direct_64    r= 64 err=4.2324e-05 proj=2.2771e-05 init=0.00010566 res=0.00034557
+F5  8D 42 union_direct_64           r= 41 err=0.0019684 proj=0.0014914 init=0.00063248 res=0.012953
+F5  8D 42 moment-union_direct_64    r= 64 err=0.00044163 proj=0.00022983 init=0.00059655 res=0.011477

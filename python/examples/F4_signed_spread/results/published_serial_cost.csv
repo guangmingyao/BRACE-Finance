@@ -1,0 +1,7 @@
+legacy_case,case,source,d,method,median_rms,worst_rms,offline_seconds,online_seconds,total_seconds
+F5,F4,archived_stage18_rounded_table,100,"Fixed march, 60",0.00124,0.00466,2.039,0.083,2.123
+F5,F4,archived_stage18_rounded_table,100,"Transport march, 60",0.000904,0.00132,2.427,0.081,2.509
+F5,F4,archived_stage18_rounded_table,100,"Global, 60",0.00097,0.00133,1.995,0.083,2.075
+F5,F4,archived_stage18_rounded_table,100,Conditional RQMC 2^10 x 4,0.00348,0.00484,0.0,0.284,0.284
+F5,F4,archived_stage18_rounded_table,100,Conditional RQMC 2^12 x 4,0.0014,0.00339,0.0,0.878,0.878
+F5,F4,archived_stage18_rounded_table,100,Conditional RQMC 2^14 x 4,0.000576,0.00213,0.0,3.516,3.516

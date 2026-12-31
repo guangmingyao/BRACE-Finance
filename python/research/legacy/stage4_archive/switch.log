@@ -1,0 +1,4 @@
+F4  8D 42 switch_direct_32          r= 32 err=2.7493e+24 proj=0.0047124 init=7712.7 res=3.5803e+27
+F4  8D 42 switch_direct_64          r= 61 err=2.9831e+25 proj=0.0037137 init=11083 res=2.4512e+28
+F4  8D 42 switch-union_direct_32    r= 32 err=2.4369e+06 proj=0.013867 init=27358 res=8.9236e+07
+F4  8D 42 switch-union_direct_64    r= 64 err=3.9757e+09 proj=0.0038716 init=5304.6 res=7.4136e+11

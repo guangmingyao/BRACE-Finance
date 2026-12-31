@@ -1,0 +1,3 @@
+legacy_case,group,source,case,d,method,timing,n,relative_rms_median,reference_uncertainty_median,online_seconds_median,total_seconds_median,relative_rms_max
+F2,regression,archived_stage15,F2,8,analytic,archive_Stage14,1,0.0,0.0,0.0001761410003382,0.0001761410003382,0.0
+F2,regression,archived_stage15,F2,8,lift_only,archive_Stage14,1,0.0066338195381868,0.0,0.0005572370000663,0.0005572370000663,0.0066338195381868

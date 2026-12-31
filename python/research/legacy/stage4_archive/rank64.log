@@ -1,0 +1,10 @@
+F1  1D 42 payoff_direct_64          r=  9 err=0.0098033 proj=0.0094986 init=0.00021202 res=0.037361
+F1  1D 42 union_direct_64           r= 40 err=0.0001354 proj=2.5401e-07 init=8.2963e-05 res=0.049091
+F2  8D 42 payoff_direct_64          r=  9 err=0.0049938 proj=0.0047177 init=0.00044291 res=0.034869
+F2  8D 42 union_direct_64           r= 40 err=6.9858e-05 proj=5.6146e-08 init=0.00019867 res=0.073697
+F3  8D 42 payoff_direct_64          r=  9 err=0.0084204 proj=0.0079191 init=0.00024915 res=0.038571
+F3  8D 42 union_direct_64           r= 40 err=0.00027948 proj=0.00019793 init=0.00010996 res=0.039291
+F4  8D 42 payoff_direct_64          r= 33 err=0.046909 proj=0.038705 init=0.00086193 res=0.27418
+F4  8D 42 union_direct_64           r= 64 err=0.041359 proj=0.01089 init=0.0010696 res=0.24491
+F5  8D 42 payoff_direct_64          r=  9 err=0.071906 proj=0.069051 init=0.0010479 res=0.34512
+F5  8D 42 union_direct_64           r= 41 err=0.0030143 proj=0.0022263 init=0.00062124 res=0.16032

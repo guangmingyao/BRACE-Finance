@@ -1,0 +1,10 @@
+test_all_payoffs_and_covariance (test_public.PaperBenchmarks.test_all_payoffs_and_covariance) ... ok
+test_global_same_space_residual (test_public.PaperBenchmarks.test_global_same_space_residual) ... ok
+test_vanilla_recovery (test_public.PaperBenchmarks.test_vanilla_recovery) ... ok
+test_baseline_and_single_parameter_changes (test_robustness.RobustnessTests.test_baseline_and_single_parameter_changes) ... ok
+test_grouped_cumulants_match_dense_full_operator (test_robustness.RobustnessTests.test_grouped_cumulants_match_dense_full_operator) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 3.077s
+
+OK

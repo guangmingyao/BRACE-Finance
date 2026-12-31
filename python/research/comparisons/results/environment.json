@@ -1,0 +1,40 @@
+{
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "pandas": "2.2.3",
+  "matplotlib": "3.10.8",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "seeds": [
+    42021,
+    42031,
+    42041
+  ],
+  "prices_per_batch_100d": 160,
+  "batches_100d": 3,
+  "polynomial_degrees": [
+    3,
+    4,
+    5
+  ],
+  "payoff_samples": 4096,
+  "reference_budget_8d": [
+    65536,
+    8
+  ],
+  "reference_budget_100d": [
+    32768,
+    8
+  ],
+  "conditional_budgets": [
+    [
+      4096,
+      4
+    ],
+    [
+      16384,
+      4
+    ]
+  ],
+  "blas_threads": 1
+}

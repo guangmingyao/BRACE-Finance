@@ -1,0 +1,22 @@
+\begin{table}[!htbp]
+\centering
+\caption{Normalized payoff functions and strikes for the
+five benchmark option contracts.}
+\label{tab:payoffs}
+\begin{tabular}{@{}lllc@{}}
+\toprule
+Case & Option contract & Normalized payoff $h(x)$ & $K$\\
+\midrule
+F1 & Single-asset call
+   & $(s_1-K)_+$, $d=1$ & $1$\\
+F2 & Geometric basket call
+   & $(\exp(\bar w^\top x)-K)_+$ & $1$\\
+F3 & Arithmetic basket call
+   & $(\sum_i\bar w_i s_i-K)_+$ & $1$\\
+F4 & Signed spread call
+   & $(\sum_i w_i s_i-K)_+$, $d$ even & $0.10$\\
+F5 & Maximum call
+   & $(\max_{1\leq i\leq d}s_i-K)_+$ & $1.35$\\
+\bottomrule
+\end{tabular}
+\end{table}

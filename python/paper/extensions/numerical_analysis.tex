@@ -1,0 +1,24 @@
+% Additional results for Example 3 (F3).
+\begin{table}[!htbp]
+\centering
+\small
+\caption{Serial dimension-scaling study for F3 using three seeds in each dimension. The same workload of 64 ordinary evaluation states and nine time points is used in all runs. Times are reported in seconds. Component medians and total medians are evaluated separately.}
+\label{tab:f3_scaling}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Quantity & 8D & 100D & 500D\\
+\midrule
+Median setup time & 3.418 & 4.847 & 27.789\\
+Median online time & 0.114 & 0.211 & 1.779\\
+Median total time & 3.563 & 5.058 & 29.519\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% Additional diagnostic for Example 1 (F1).
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\textwidth]{figures/F1_temporal_refinement.pdf}
+\caption{Fixed-space temporal refinement for F1 using seed 31021 and spatial rank 39. Relative temporal differences are measured against the corresponding degree-six, 480-slab numerical trajectory for each recovery method, using a common time-integrated empirical value norm normalized by the analytical price norm. Dotted lines show the difference between the 240- and 480-slab fine trajectories; they are reference-resolution diagnostics rather than certified error bounds.}
+\label{fig:f1_temporal_refinement}
+\end{figure}

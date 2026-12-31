@@ -1,0 +1,11 @@
+{
+  "inherited": 2498,
+  "trials": 12,
+  "fits": 144,
+  "direct_and_brace_controls": 63,
+  "max_replay": 0.0,
+  "max_continuity": 1.734723475976807e-18,
+  "max_maturity": 0.0,
+  "max_pythagorean_defect": 4.607859233063394e-19,
+  "max_old_prediction_difference": 2.9443369964354815e-10
+}

@@ -1,0 +1,7 @@
+legacy_case,case,source,d,seed,reference_rms,reference_se_rms,march60_abs_rms,global60_abs_rms,transport60_abs_rms
+F5,F4,archived_stage18_rounded_table,100,1871,1.46e-08,1.59e-09,2.25e-07,1.32e-07,1.53e-07
+F5,F4,archived_stage18_rounded_table,100,1971,1.17e-09,8.81e-10,2.23e-07,1.63e-07,1.39e-07
+F5,F4,archived_stage18_rounded_table,100,2071,0.00015,4.92e-09,1.43e-07,9.39e-08,3.97e-08
+F5,F4,archived_stage18_rounded_table,100,2171,2.45e-05,3.91e-09,1.63e-07,1.09e-07,8.54e-08
+F5,F4,archived_stage18_rounded_table,100,2271,2.03e-09,1.72e-09,9.81e-08,7.85e-08,5.25e-08
+F5,F4,archived_stage18_rounded_table,100,2371,0.00407,8.81e-09,3.42e-07,2.83e-07,1.85e-07

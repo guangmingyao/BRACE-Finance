@@ -1,0 +1,3 @@
+F2 16D 42 union_direct_32           r= 32 err=5.3283e-06 proj=5.2955e-07 init=0.0001348 res=0.0046797
+F3 16D 42 union_direct_32           r= 32 err=0.00016127 proj=0.00014141 init=7.5508e-05 res=0.001594
+F5 16D 42 union_direct_32           r= 32 err=0.00236 proj=0.0022034 init=0.0022739 res=0.013204

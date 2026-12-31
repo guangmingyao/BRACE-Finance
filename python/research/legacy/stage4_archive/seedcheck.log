@@ -1,0 +1,16 @@
+F1  1D 142 payoff_direct_32          r=  9 err=0.0096357 proj=0.0093489 init=0.00032196 res=0.031906
+F1  1D 142 union_direct_32           r= 32 err=6.162e-06 proj=1.3183e-06 init=0.00013121 res=0.0063742
+F1  1D 242 payoff_direct_32          r=  9 err=0.0092957 proj=0.0090314 init=0.00032812 res=0.031889
+F1  1D 242 union_direct_32           r= 32 err=5.3648e-06 proj=7.4509e-07 init=0.0001531 res=0.0039312
+F2  8D 142 payoff_direct_32          r=  9 err=0.0056294 proj=0.0052535 init=0.0003908 res=0.020544
+F2  8D 142 union_direct_32           r= 32 err=7.427e-06 proj=5.2938e-07 init=0.00015154 res=0.0059862
+F2  8D 242 payoff_direct_32          r=  9 err=0.0051077 proj=0.0048674 init=0.00035576 res=0.019299
+F2  8D 242 union_direct_32           r= 32 err=6.9633e-06 proj=7.5311e-07 init=9.8244e-05 res=0.0050316
+F3  8D 142 payoff_direct_32          r=  9 err=0.0095596 proj=0.0087887 init=0.00027722 res=0.033887
+F3  8D 142 union_direct_32           r= 32 err=0.00028028 proj=0.00022817 init=0.00011108 res=0.002688
+F3  8D 242 payoff_direct_32          r=  9 err=0.0084844 proj=0.0080929 init=0.00037663 res=0.032306
+F3  8D 242 union_direct_32           r= 32 err=0.0002691 proj=0.00024572 init=0.00018091 res=0.0038081
+F5  8D 142 payoff_direct_32          r=  9 err=0.085321 proj=0.083676 init=0.0012921 res=0.38774
+F5  8D 142 union_direct_32           r= 32 err=0.0042012 proj=0.0031757 init=0.0007797 res=0.036599
+F5  8D 242 payoff_direct_32          r=  9 err=0.077886 proj=0.076908 init=0.0013297 res=0.26836
+F5  8D 242 union_direct_32           r= 32 err=0.0041694 proj=0.0033172 init=0.00058354 res=0.021167

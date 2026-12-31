@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the BRACE-Finance manuscript and this repository release."
+title: "BRACE-Finance: Payoff-adapted space-time residual recovery for high-dimensional European option pricing"
+type: software
+authors:
+  - given-names: Kalani
+    family-names: Rubasinghe Kattadige
+  - given-names: Yumeng
+    family-names: Ren
+  - given-names: Yan
+    family-names: Ma
+  - given-names: Guangming
+    family-names: Yao
+    affiliation: Clarkson University
+version: "1.0.0-prepublication"

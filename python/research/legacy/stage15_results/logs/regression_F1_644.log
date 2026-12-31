@@ -1,0 +1,7 @@
+F1_d1_644 fixed_full 39 0.5
+F1_d1_644 fixed_shallow 18 0.6
+F1_d1_644 fixed_lean 16 0.6
+F1_d1_644 predictions frozen
+F1_d1_644 fixed baseline replay max absolute delta 5.722888829495787e-11
+F1_d1_644 narrow baseline replay max absolute delta 1.9644563753473676e-12
+F1_d1_644 DONE 0.7 [('fixed_full', '3.1e-05'), ('fixed_shallow', '0.000519'), ('fixed_lean', '0.000525')]

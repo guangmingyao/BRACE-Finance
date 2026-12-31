@@ -1,0 +1,9 @@
+{
+  "pages": 44,
+  "references": 29,
+  "historical_tables_byte_identical": 26,
+  "historical_figures_byte_identical": 8,
+  "baseline_tests": 128,
+  "latex_warning_lines": [],
+  "stage19_algorithm_source_identical_to_archive": 155
+}

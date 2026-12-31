@@ -1,0 +1,155 @@
+{
+  "paper_to_legacy": {
+    "F1": "F1",
+    "F2": "F2",
+    "F3": "F3",
+    "F4": "F5",
+    "F5": "F4"
+  },
+  "parameters": {
+    "K0": 100,
+    "T": 1,
+    "r": 0.03,
+    "equicorrelation": 0.35,
+    "volatility": "0.18+0.02*((i-1)%8)",
+    "dividend_yield": "0.005*((i-1)%5)"
+  },
+  "cases": {
+    "F1": {
+      "contract": "single-asset call",
+      "strike": 1,
+      "dimensions": [
+        1
+      ],
+      "reference": "analytical Black-Scholes"
+    },
+    "F2": {
+      "contract": "geometric basket call",
+      "strike": 1,
+      "dimensions": [
+        8,
+        100
+      ],
+      "reference": "analytical geometric basket"
+    },
+    "F3": {
+      "contract": "arithmetic basket call",
+      "strike": 1,
+      "dimensions": [
+        8,
+        100,
+        500
+      ],
+      "reference": "conditional RQMC"
+    },
+    "F4": {
+      "contract": "signed spread call",
+      "strike": 0.1,
+      "dimensions": [
+        8,
+        50,
+        100
+      ],
+      "reference": "conditional RQMC"
+    },
+    "F5": {
+      "contract": "maximum call",
+      "strike": 1.35,
+      "dimensions": [
+        8
+      ],
+      "reference": "conditional GH/GL quadrature"
+    }
+  },
+  "baseline": {
+    "basis_rows": 1024,
+    "recovery_rows": 1024,
+    "time_slabs": 60,
+    "time_degree": 6,
+    "time_quadrature_nodes": 14,
+    "action_cap": 36,
+    "payoff_inverse_depth": 3,
+    "source_inverse_depth": 2,
+    "graph_weight": 0.03
+  },
+  "cohorts": {
+    "regression": [
+      644
+    ],
+    "primary": [
+      644,
+      744,
+      844
+    ],
+    "confirmation": [
+      1245,
+      1345,
+      1445
+    ],
+    "stability_8D": [
+      1871,
+      1971,
+      2071
+    ],
+    "stability_F4_100D": [
+      1871,
+      1971,
+      2071,
+      2171,
+      2271,
+      2371
+    ],
+    "validation": [
+      31021,
+      31031,
+      31041
+    ],
+    "comparisons": [
+      42021,
+      42031,
+      42041
+    ]
+  },
+  "note": "See original stage protocols for exact per-case seed membership and method restrictions. Do not pool cohorts or confuse fresh replay timing with the original serial results.",
+  "extensions": {
+    "F3_500D": {
+      "seeds": [
+        31021,
+        31031,
+        31041
+      ],
+      "reference_power": 16,
+      "reference_scrambles": 8,
+      "ordinary_states": 64,
+      "narrow_states": 64
+    },
+    "F3_robustness": {
+      "dimension": 8,
+      "seeds": [
+        31021,
+        31031,
+        31041
+      ],
+      "strikes": [
+        0.8,
+        1,
+        1.2
+      ],
+      "volatility_multipliers": [
+        0.75,
+        1,
+        1.25
+      ],
+      "equicorrelations": [
+        0.1,
+        0.35,
+        0.7
+      ],
+      "variation": "one at a time; baseline unchanged",
+      "reference_power": 15,
+      "reference_scrambles": 8,
+      "ordinary_states": 128,
+      "narrow_states": 128
+    }
+  }
+}

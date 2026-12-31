@@ -1,0 +1,10 @@
+{
+ "purpose":"One-factor-at-a-time sensitivity of frozen Stage15 BRACE-Finance; no new solver or automated parameter selection.",
+ "trials":{"regression":{"F1:1":[644],"F2:8":[644],"F3:8":[644]},"primary":{"F4:8":[644,744,844],"F5:8":[644,744,844]},"confirmation":{"F5:100":[1245,1345,1445]}},
+ "baseline":{"action_cap":36,"basis_rows":1024,"recovery_rows":1024,"graded_slabs":60,"degree":6,"design":"fixed"},
+ "rank_caps":[12,24,36], "recovery_rows":[256,512,1024,2048],"graded_slabs":[15,30,60,120],"degree":[3,6,9],
+ "transport_extra":"F5:100 only, same fixed full basis and same 60 degree-6 slabs, 256/512/1024/2048 residual rows with 25% transported",
+ "references":"Stage15 archived reference grids; retrospective resolution tests, even on prior fresh-confirmation seeds. No reference prices used in constructing fits. No new dimension-wide convergence theorem.",
+ "audit":"same archived ordinary/narrow evaluation prices; 48 independent ordinary and transported residual-time probes (logarithmic and linear), independent of recovery; F4 residual uses numerical derivative integral; not certified continuum error.",
+ "cost":"Wall times for factorization and solve and source assembly recorded; shared preparation separately recorded, not used as complete matched speed claims. Separate serial accuracy-cost experiment for F4 8 and F5 100."
+}

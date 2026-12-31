@@ -1,0 +1,16 @@
+confirmation_F5_d100_1445 baseline rank 45 elapsed 5.12
+confirmation_F5_d100_1445 cap12 rank 21 elapsed 5.25
+confirmation_F5_d100_1445 cap24 rank 33 elapsed 5.51
+confirmation_F5_d100_1445 rows256 rank 45 elapsed 6.05
+confirmation_F5_d100_1445 rows512 rank 45 elapsed 6.51
+confirmation_F5_d100_1445 rows2048 rank 45 elapsed 6.96
+confirmation_F5_d100_1445 slabs15 rank 45 elapsed 7.49
+confirmation_F5_d100_1445 slabs30 rank 45 elapsed 7.98
+confirmation_F5_d100_1445 slabs120 rank 45 elapsed 8.66
+confirmation_F5_d100_1445 degree3 rank 45 elapsed 8.89
+confirmation_F5_d100_1445 degree9 rank 45 elapsed 10.42
+confirmation_F5_d100_1445 transport256 rank 45 elapsed 10.99
+confirmation_F5_d100_1445 transport512 rank 45 elapsed 11.42
+confirmation_F5_d100_1445 transport1024 rank 45 elapsed 12.03
+confirmation_F5_d100_1445 transport2048 rank 45 elapsed 12.48
+DONE confirmation_F5_d100_1445 15 12.63

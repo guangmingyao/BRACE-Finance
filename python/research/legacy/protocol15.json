@@ -1,0 +1,13 @@
+{
+ "purpose":"Retrospective component ablation and prospective matched-seed sampling confirmation; no new pricing mechanism.",
+ "primary":{"cases":["F4:8","F5:8","F5:50","F5:100"],"seeds":[644,744,844],"reference":"frozen Stage 14 references and test grids"},
+ "regression":{"cases":["F1:1","F2:8","F3:8"],"seeds":[644]},
+ "confirmation":{"cases":["F5:100"],"seeds":[1245,1345,1445],"reference":"fresh independent conditional RQMC 2^16 x 8, fixed/narrow grids; predictions saved first"},
+ "methods":{"fixed_full":"unchanged Stage14 fixed basis, free recovery; control","fixed_no5":"exclude fifth-order columns before action solves; F3/F5","fixed_shallow":"one action per payoff shift and source time, same anchors","fixed_source":"source actions only, depth 2, same anchors","fixed_payoff":"payoff actions only, depth 3, same anchors","fixed_noanchors":"full actions without asset anchors, keep constant","fixed_lean":"one action per shift/time, no asset anchors, keep constant","fixed_transport":"same full fixed basis; 256 transported rows replace last 256 fixed test rows","adaptive_full":"full adaptive basis and test rows","adaptive_transport":"full adaptive basis; transported recovery rows"},
+ "primary_methods":["fixed_full","fixed_no5","fixed_shallow","fixed_source","fixed_payoff","fixed_noanchors","fixed_lean","fixed_transport"],
+ "confirmation_methods":["fixed_full","fixed_transport","adaptive_full","adaptive_transport","fixed_lean"],
+ "regression_methods":["fixed_full","fixed_no5","fixed_shallow","fixed_lean"],
+ "selection":"No oracle or automatic selector; report matched paired ratios and worst seeds. Treat ablations as exploratory; confirmation only supports matched sampling comparisons. Smaller rank is intentional, not a rank-matched comparison.",
+ "time":"same 60 dyadic slabs, degree 6, weighted continuous strong residual; exact zero incoming homogeneous trace; no guards",
+ "offline_cost":"standalone sum of measured state/feature construction, action basis, source, factorization, solve; full raw bank charged even when dropping k5; transported rows charged in addition to basis fitting rows; audits/reference excluded. Shared components charged fully for each method. Fresh comparisons use measured design14 candidate block costs; primary historical controls have separately measured timing."
+}

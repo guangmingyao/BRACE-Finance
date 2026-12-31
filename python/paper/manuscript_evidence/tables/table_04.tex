@@ -1,0 +1,26 @@
+\begin{table}[!htbp]
+\centering
+\small
+\caption{Standardized serial BRACE-Finance timings for the five benchmarks. Each dimension uses three independent seeds and 320 price queries per seed (64 states and five positive times). Times are elapsed wall-clock seconds; setup, evaluation, and per-trial total medians are taken separately.}
+\label{tab:final_serial_all}
+\begin{tabular}{@{}lrlrrrrr@{}}
+\toprule
+Case & $d$ & Design & $R$ & Setup (s) & Eval. (s) & Total (s) & Total range (s) \\
+\midrule
+F1 & 1 & fixed & 39 & 0.754 & 0.008 & 0.762 & 0.622--1.485 \\
+F2 & 8 & fixed & 53 & 1.333 & 0.007 & 1.341 & 1.262--1.349 \\
+F2 & 100 & fixed & 45 & 1.097 & 0.020 & 1.112 & 1.081--1.220 \\
+F3 & 8 & fixed & 53 & 3.253 & 0.068 & 3.320 & 3.074--3.813 \\
+F3 & 100 & fixed & 45 & 4.074 & 0.128 & 4.193 & 3.742--5.210 \\
+F3 & 500 & fixed & 45 & 24.694 & 1.556 & 26.687 & 24.702--27.214 \\
+F4 & 8 & fixed & 53 & 3.637 & 0.066 & 3.749 & 2.965--4.677 \\
+F4 & 8 & transported & 53 & 3.747 & 0.104 & 3.851 & 3.392--3.905 \\
+F4 & 50 & fixed & 45 & 3.863 & 0.085 & 3.967 & 3.740--4.001 \\
+F4 & 50 & transported & 45 & 3.381 & 0.109 & 3.495 & 3.345--4.093 \\
+F4 & 100 & fixed & 45 & 4.959 & 0.133 & 5.092 & 4.029--6.349 \\
+F4 & 100 & transported & 45 & 5.187 & 0.119 & 5.305 & 4.686--5.318 \\
+F5 & 8 & fixed & 53 & 24.052 & 0.402 & 24.454 & 22.116--25.299 \\
+F5 & 8 & transported & 53 & 25.364 & 0.538 & 25.865 & 24.165--28.161 \\
+\bottomrule
+\end{tabular}
+\end{table}

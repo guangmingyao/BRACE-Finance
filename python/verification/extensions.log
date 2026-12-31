@@ -1,0 +1,29 @@
+31021 PASS: two methods, two evaluation laws
+31031 PASS: two methods, two evaluation laws
+31041 PASS: two methods, two evaluation laws
+Verified 12 method/law records, exact maturity, and global objective ordering.
+Verified 500D reference agreement, nine scaling records and both temporal fine-reference differences/slopes.
+baseline_31021 PASS
+baseline_31031 PASS
+baseline_31041 PASS
+strike_low_31021 PASS
+strike_low_31031 PASS
+strike_low_31041 PASS
+strike_high_31021 PASS
+strike_high_31031 PASS
+strike_high_31041 PASS
+vol_low_31021 PASS
+vol_low_31031 PASS
+vol_low_31041 PASS
+vol_high_31021 PASS
+vol_high_31031 PASS
+vol_high_31041 PASS
+corr_low_31021 PASS
+corr_low_31031 PASS
+corr_low_31041 PASS
+corr_high_31021 PASS
+corr_high_31031 PASS
+corr_high_31041 PASS
+Verified 42 method/law records; max price replay difference 0; max baseline difference 0.
+Verified both robustness summary tables.
+EXIT: 0

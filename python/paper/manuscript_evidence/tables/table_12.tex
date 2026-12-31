@@ -1,0 +1,35 @@
+\begin{table}[!htbp]
+\centering
+\small
+\caption{Comparison of BRACE-Finance, polynomial PDE recovery, and conditional RQMC for F3 in eight dimensions. Errors and computational times are medians over three independent trials, except for the worst pricing error. The median reference uncertainty is $3.31\times10^{-7}$.}
+\label{tab:poly_F3}
+\maxwidthtable{
+\begin{tabular}{@{}lccccrr@{}}
+\toprule
+Method & Rank & Price median & Price worst & Maturity error
+& Setup (s) & Total (s)\\
+\midrule
+BRACE fixed
+& 53 & $2.56\times10^{-5}$ & $4.67\times10^{-5}$
+& $0$ & 1.473 & 1.518\\
+BRACE transported
+& 53 & $2.25\times10^{-5}$ & $3.09\times10^{-5}$
+& $0$ & 1.499 & 1.544\\
+Hermite degree 3
+& 165 & $9.05\times10^{-2}$ & $1.16\times10^{-1}$
+& $1.33\times10^{-1}$ & 0.080 & 0.081\\
+Hermite degree 4
+& 495 & $5.74\times10^{-2}$ & $6.48\times10^{-2}$
+& $9.05\times10^{-2}$ & 0.428 & 0.431\\
+Hermite degree 5
+& 1287 & $5.63\times10^{-2}$ & $6.92\times10^{-2}$
+& $8.62\times10^{-2}$ & 1.672 & 1.679\\
+Conditional RQMC ($2^{12}\times4$)
+& -- & $6.59\times10^{-6}$ & $1.15\times10^{-5}$
+& $0$ & 0.000 & 0.232\\
+Conditional RQMC ($2^{14}\times4$)
+& -- & $2.74\times10^{-6}$ & $3.53\times10^{-6}$
+& $0$ & 0.000 & 0.979\\
+\bottomrule
+\end{tabular}}
+\end{table}

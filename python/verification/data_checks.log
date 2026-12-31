@@ -1,0 +1,5 @@
+Polynomial moment and basis tests passed
+Verified 36 newly timed Stage18 direct/PDE serial comparison records.
+Validated 30 archived validation fits, 90 regenerated stability fits, 78 archived comparison rows.
+Replayed 100D spread rows matching historically printed accuracy: [1871, 1971, 2071, 2171, 2271, 2371]
+All public CSV benchmark mappings are consistent.

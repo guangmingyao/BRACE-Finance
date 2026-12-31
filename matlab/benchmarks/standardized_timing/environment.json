@@ -1,0 +1,56 @@
+{
+  "cpu_model": "AMD EPYC 9V74 80-Core Processor",
+  "logical_processors_available": 9,
+  "system_memory": "10206448 kB",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "threadpools": [
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libscipy_openblas",
+      "filepath": "libscipy_openblas64_-fdde5778.so",
+      "version": "0.3.30",
+      "threading_layer": "pthreads",
+      "architecture": "SkylakeX"
+    },
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libscipy_openblas",
+      "filepath": "libscipy_openblas-6cdc3b4a.so",
+      "version": "0.3.30",
+      "threading_layer": "pthreads",
+      "architecture": "SkylakeX"
+    }
+  ],
+  "timer": "time.perf_counter (elapsed wall time)",
+  "states": 64,
+  "times": [
+    0.01,
+    0.05,
+    0.25,
+    0.5,
+    1.0
+  ],
+  "query_count": 320,
+  "seeds_standard": [
+    31021,
+    31031,
+    31041
+  ],
+  "seeds_spread_max": [
+    644,
+    744,
+    844
+  ],
+  "reference_policy": "archived independent references subset; no reference generation or scoring timed",
+  "model_initialization": "shared model parameters constructed before method timing; input data already in memory",
+  "cache_policy": "grouped tensor and scalar connected caches cleared before every BRACE fit; one numerical warm-up before study",
+  "comparison_policies": "matched states and times; direct pricing has no offline fit; numerical quadrature and simulation discrepancy measured against archived reference; no certification of independent reference accuracy",
+  "notes": "Comparisons performed sequentially in one Python process. The OS scheduler and shared-host load are not controlled."
+}

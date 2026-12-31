@@ -1,0 +1,12 @@
+regression_F1_d1_644 baseline rank 39 elapsed 0.67
+regression_F1_d1_644 cap12 rank 15 elapsed 0.72
+regression_F1_d1_644 cap24 rank 27 elapsed 0.92
+regression_F1_d1_644 rows256 rank 39 elapsed 1.31
+regression_F1_d1_644 rows512 rank 39 elapsed 1.68
+regression_F1_d1_644 rows2048 rank 39 elapsed 2.05
+regression_F1_d1_644 slabs15 rank 39 elapsed 2.44
+regression_F1_d1_644 slabs30 rank 39 elapsed 2.84
+regression_F1_d1_644 slabs120 rank 39 elapsed 3.59
+regression_F1_d1_644 degree3 rank 39 elapsed 3.79
+regression_F1_d1_644 degree9 rank 39 elapsed 5.03
+DONE regression_F1_d1_644 11 5.11

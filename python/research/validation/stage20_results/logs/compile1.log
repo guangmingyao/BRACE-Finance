@@ -1,0 +1,734 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian) (preloaded format=pdflatex)
+ restricted \write18 enabled.
+entering extended mode
+(./paper.tex
+LaTeX2e <2024-11-01> patch level 2
+L3 programming layer <2025-01-18>
+(/usr/share/texlive/texmf-dist/tex/latex/base/article.cls
+Document Class: article 2024/06/29 v1.4n Standard LaTeX document class
+(/usr/share/texlive/texmf-dist/tex/latex/base/size11.clo)) (./preamble.tex
+(/usr/share/texlive/texmf-dist/tex/latex/geometry/geometry.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/keyval.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/iftex/ifvtex.sty
+(/usr/share/texlive/texmf-dist/tex/generic/iftex/iftex.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsmath.sty
+For additional information on amsmath, use the `?' option.
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amstext.sty
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsgen.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsbsy.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsopn.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amssymb.sty
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amsfonts.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/amscls/amsthm.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/mathtools/mathtools.sty
+(/usr/share/texlive/texmf-dist/tex/latex/tools/calc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/mathtools/mhsetup.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/booktabs/booktabs.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/tools/array.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/graphicx.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/graphics.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/trig.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/graphics.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-def/pdftex.def)))
+(/usr/share/texlive/texmf-dist/tex/latex/caption/caption.sty
+(/usr/share/texlive/texmf-dist/tex/latex/caption/caption3.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/adjustbox/adjustbox.sty
+(/usr/share/texlive/texmf-dist/tex/latex/xkeyval/xkeyval.sty
+(/usr/share/texlive/texmf-dist/tex/generic/xkeyval/xkeyval.tex
+(/usr/share/texlive/texmf-dist/tex/generic/xkeyval/xkvutils.tex)))
+(/usr/share/texlive/texmf-dist/tex/latex/adjustbox/adjcalc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/adjustbox/trimclip.sty
+(/usr/share/texlive/texmf-dist/tex/latex/collectbox/collectbox.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/adjustbox/tc-pdftex.def))
+(/usr/share/texlive/texmf-dist/tex/latex/ifoddpage/ifoddpage.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/varwidth/varwidth.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/microtype.sty
+(/usr/share/texlive/texmf-dist/tex/latex/etoolbox/etoolbox.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/microtype-pdftex.def)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/microtype.cfg))
+(/usr/share/texlive/texmf-dist/tex/latex/placeins/placeins.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/natbib/natbib.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/hyperref.sty
+(/usr/share/texlive/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/pdfescape/pdfescape.sty
+(/usr/share/texlive/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
+(/usr/share/texlive/texmf-dist/tex/generic/infwarerr/infwarerr.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/hycolor/hycolor.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/nameref.sty
+(/usr/share/texlive/texmf-dist/tex/latex/refcount/refcount.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty
+(/usr/share/texlive/texmf-dist/tex/latex/kvoptions/kvoptions.sty)))
+(/usr/share/texlive/texmf-dist/tex/generic/stringenc/stringenc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/pd1enc.def)
+(/usr/share/texlive/texmf-dist/tex/generic/intcalc/intcalc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/puenc.def)
+(/usr/share/texlive/texmf-dist/tex/latex/url/url.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/bitset/bitset.sty
+(/usr/share/texlive/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/base/atbegshi-ltx.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/hpdftex.def
+(/usr/share/texlive/texmf-dist/tex/latex/base/atveryend-ltx.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty
+(/usr/share/texlive/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty))))
+(/usr/share/texlive/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def)
+No file paper.aux.
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+(/usr/share/texlive/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+) (/usr/share/texlive/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+(/usr/share/texlive/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg))
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-cmr.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsa.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-msa.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-msb.cfg)
+
+Package natbib Warning: Citation `black1973' on page 1 undefined on input line 
+16.
+
+
+Package natbib Warning: Citation `merton1973' on page 1 undefined on input line
+ 16.
+
+
+Package natbib Warning: Citation `glasserman2004' on page 1 undefined on input 
+line 18.
+
+
+Package natbib Warning: Citation `owen1997' on page 1 undefined on input line 1
+8.
+
+
+Package natbib Warning: Citation `curran1994' on page 1 undefined on input line
+ 18.
+
+
+Package natbib Warning: Citation `bayer2018' on page 1 undefined on input line 
+18.
+
+
+Package natbib Warning: Citation `stulz1982' on page 1 undefined on input line 
+18.
+
+
+Package natbib Warning: Citation `johnson1987' on page 1 undefined on input lin
+e 18.
+
+
+Package natbib Warning: Citation `carmona2003' on page 1 undefined on input lin
+e 18.
+
+
+Package natbib Warning: Citation `bungartz2004' on page 1 undefined on input li
+ne 18.
+
+
+Package natbib Warning: Citation `reisinger2007' on page 1 undefined on input l
+ine 18.
+
+
+Package natbib Warning: Citation `han2018' on page 1 undefined on input line 18
+.
+
+
+Package natbib Warning: Citation `sirignano2018' on page 1 undefined on input l
+ine 18.
+
+
+Package natbib Warning: Citation `acworth1998' on page 1 undefined on input lin
+e 18.
+
+
+Package natbib Warning: Citation `glau2019tensor' on page 1 undefined on input 
+line 18.
+
+
+Package natbib Warning: Citation `glau2020parametric' on page 1 undefined on in
+put line 18.
+
+
+Package natbib Warning: Citation `arenstein2025qtt' on page 1 undefined on inpu
+t line 18.
+
+
+[1{/tmp/brace19_tex/pdftex.map}]
+
+Package natbib Warning: Citation `yao2026brace' on page 2 undefined on input li
+ne 20.
+
+
+Package natbib Warning: Citation `guttel2013' on page 2 undefined on input line
+ 22.
+
+
+[2] (./governing_problem20.tex
+
+Package natbib Warning: Citation `black1973' on page 3 undefined on input line 
+8.
+
+
+Package natbib Warning: Citation `merton1973' on page 3 undefined on input line
+ 8.
+
+
+Package natbib Warning: Citation `duffy2006' on page 3 undefined on input line 
+8.
+
+
+LaTeX Warning: Reference `eq:spot_terminal' on page 3 undefined on input line 3
+7.
+
+
+LaTeX Warning: Reference `eq:growth_bc' on page 3 undefined on input line 37.
+
+
+[3]
+
+LaTeX Warning: Reference `tab:payoffs' on page 4 undefined on input line 70.
+
+
+[4]
+
+LaTeX Warning: Reference `eq:exact_geometric' on page 5 undefined on input line
+ 93.
+
+
+LaTeX Warning: Reference `eq:greeks' on page 5 undefined on input line 105.
+
+
+Overfull \hbox (33.97588pt too wide) in paragraph at lines 104--107
+\OT1/cmr/m/n/10.95 (-20) which give spot Greek-s vi-a []. The F1 cur-ren-cy Del
+ta and Gam-ma are $\OML/cmm/m/it/10.95 e[]\OT1/cmr/m/n/10.95 (-20) ^^H(\OML/cmm
+/m/it/10.95 d[]\OT1/cmr/m/n/10.95 (-20) )$ and $\OML/cmm/m/it/10.95 e[]'\OT1/cm
+r/m/n/10.95 (-20) (\OML/cmm/m/it/10.95 d[]\OT1/cmr/m/n/10.95 (-20) )\OML/cmm/m/
+it/10.95 =\OT1/cmr/m/n/10.95 (-20) (\OML/cmm/m/it/10.95 S[]^^[[][]\OT1/cmr/m/n/
+10.95 (-20) )$,
+
+Package natbib Warning: Citation `curran1994' on page 5 undefined on input line
+ 108.
+
+
+Package natbib Warning: Citation `ju2002' on page 5 undefined on input line 108
+.
+
+
+Package natbib Warning: Citation `bayer2018' on page 5 undefined on input line 
+108.
+
+
+Package natbib Warning: Citation `margrabe1978' on page 5 undefined on input li
+ne 108.
+
+
+Package natbib Warning: Citation `carmona2003' on page 5 undefined on input lin
+e 108.
+
+
+Package natbib Warning: Citation `li2008' on page 5 undefined on input line 108
+.
+
+
+LaTeX Warning: Reference `sec:competitors' on page 5 undefined on input line 10
+8.
+
+
+LaTeX Warning: Reference `app:reference' on page 5 undefined on input line 108.
+
+
+
+Package natbib Warning: Citation `stulz1982' on page 5 undefined on input line 
+108.
+
+
+Package natbib Warning: Citation `johnson1987' on page 5 undefined on input lin
+e 108.
+
+)
+[5] (./lift_audit.tex
+
+LaTeX Warning: Reference `eq:cancel' on page 6 undefined on input line 8.
+
+)
+[6] (./max_audit.tex
+
+LaTeX Warning: Reference `eq:factor-res' on page 7 undefined on input line 7.
+
+)
+
+LaTeX Warning: Reference `app:implementation' on page 7 undefined on input line
+ 109.
+
+
+LaTeX Warning: Reference `eq:jet' on page 7 undefined on input line 119.
+
+
+LaTeX Warning: Reference `eq:operator' on page 7 undefined on input line 119.
+
+
+[7]
+
+LaTeX Warning: Reference `eq:action' on page 8 undefined on input line 128.
+
+
+[8]
+
+LaTeX Warning: Reference `eq:trajectory' on page 9 undefined on input line 180.
+
+
+(./stability_theory18.tex
+[9]
+[10]
+
+LaTeX Warning: Reference `eq:energybound18' on page 11 undefined on input line 
+45.
+
+)
+[11]
+
+LaTeX Warning: Reference `eq:transport' on page 12 undefined on input line 223.
+
+
+
+LaTeX Warning: Reference `eq:dom' on page 12 undefined on input line 223.
+
+
+LaTeX Warning: Reference `eq:ls' on page 12 undefined on input line 231.
+
+
+Package natbib Warning: Citation `cohen2017weighted' on page 12 undefined on in
+put line 251.
+
+
+LaTeX Warning: Reference `eq:terminal' on page 12 undefined on input line 251.
+
+
+[12] (./theory_audit.tex
+
+LaTeX Warning: Reference `prop:dom' on page 13 undefined on input line 2.
+
+
+LaTeX Warning: Reference `prop:sample' on page 13 undefined on input line 7.
+
+
+LaTeX Warning: Reference `eq:liftperturb' on page 13 undefined on input line 19
+.
+
+)
+[13] (./competitors20.tex
+
+LaTeX Warning: Reference `eq:reference' on page 14 undefined on input line 2.
+
+
+Package natbib Warning: Citation `boyle1977' on page 14 undefined on input line
+ 12.
+
+
+Package natbib Warning: Citation `glasserman2004' on page 14 undefined on input
+ line 12.
+
+
+Package natbib Warning: Citation `caflisch1998' on page 14 undefined on input l
+ine 12.
+
+
+LaTeX Warning: Reference `eq:mc20' on page 14 undefined on input line 20.
+
+
+Package natbib Warning: Citation `sobol1967' on page 14 undefined on input line
+ 21.
+
+
+Package natbib Warning: Citation `owen1997' on page 14 undefined on input line 
+21.
+
+
+Package natbib Warning: Citation `acworth1998' on page 14 undefined on input li
+ne 21.
+
+
+Package natbib Warning: Citation `dick2013' on page 14 undefined on input line 
+21.
+
+
+[14]
+
+LaTeX Warning: Reference `app:reference' on page 15 undefined on input line 30.
+
+
+
+Package natbib Warning: Citation `bayer2018' on page 15 undefined on input line
+ 30.
+
+
+Package natbib Warning: Citation `curran1994' on page 15 undefined on input lin
+e 30.
+
+
+LaTeX Warning: Reference `sec:lift' on page 15 undefined on input line 40.
+
+
+Package natbib Warning: Citation `duffy2006' on page 15 undefined on input line
+ 43.
+
+
+Package natbib Warning: Citation `bungartz2004' on page 15 undefined on input l
+ine 43.
+
+
+Package natbib Warning: Citation `reisinger2007' on page 15 undefined on input 
+line 43.
+
+
+Package natbib Warning: Citation `glau2019tensor' on page 15 undefined on input
+ line 43.
+
+
+Package natbib Warning: Citation `arenstein2025qtt' on page 15 undefined on inp
+ut line 43.
+
+
+Package natbib Warning: Citation `han2018' on page 15 undefined on input line 4
+3.
+
+
+Package natbib Warning: Citation `sirignano2018' on page 15 undefined on input 
+line 43.
+
+
+Package natbib Warning: Citation `glau2020parametric' on page 15 undefined on i
+nput line 43.
+
+
+Package natbib Warning: Citation `bochev2009' on page 15 undefined on input lin
+e 43.
+
+
+Package natbib Warning: Citation `cohen2017weighted' on page 15 undefined on in
+put line 43.
+
+)
+[15]
+
+LaTeX Warning: Reference `tab:payoffs' on page 16 undefined on input line 269.
+
+
+LaTeX Warning: Reference `sec:validation18' on page 16 undefined on input line 
+269.
+
+
+LaTeX Warning: Reference `app:reference' on page 16 undefined on input line 271
+.
+
+
+LaTeX Warning: Reference `tab:balanced20' on page 16 undefined on input line 27
+6.
+
+
+LaTeX Warning: Reference `app:stage20' on page 16 undefined on input line 276.
+
+(./tables/balanced20.tex) (./examples20.tex
+
+LaTeX Warning: Reference `eq:exact_vanilla' on page 16 undefined on input line 
+2.
+
+
+LaTeX Warning: Reference `tab:balanced20' on page 16 undefined on input line 2.
+
+
+
+LaTeX Warning: Reference `app:additional' on page 16 undefined on input line 2.
+
+
+
+LaTeX Warning: Reference `fig:f1solution20' on page 16 undefined on input line 
+8.
+
+
+[16]
+
+LaTeX Warning: Reference `eq:exact_geometric' on page 17 undefined on input lin
+e 12.
+
+
+LaTeX Warning: Reference `eq:exact_geometric' on page 17 undefined on input lin
+e 15.
+
+
+LaTeX Warning: Reference `eq:exact_geometric' on page 17 undefined on input lin
+e 15.
+
+
+LaTeX Warning: Reference `fig:f2solution20' on page 17 undefined on input line 
+18.
+
+
+[17 <./figures/solution_F1_20.pdf>]
+
+LaTeX Warning: Reference `tab:balanced20' on page 18 undefined on input line 22
+.
+
+
+LaTeX Warning: Reference `fig:f2solution20' on page 18 undefined on input line 
+25.
+
+
+LaTeX Warning: Reference `fig:f2solution20' on page 18 undefined on input line 
+25.
+
+
+LaTeX Warning: Reference `fig:f3solution20' on page 18 undefined on input line 
+28.
+
+
+[18 <./figures/solution_F2_20.pdf>]
+
+LaTeX Warning: Reference `tab:main' on page 19 undefined on input line 32.
+
+
+LaTeX Warning: Reference `fig:f5solution20' on page 19 undefined on input line 
+38.
+
+
+LaTeX Warning: Reference `sec:lift' on page 19 undefined on input line 42.
+
+
+LaTeX Warning: Reference `eq:max_reference20' on page 19 undefined on input lin
+e 42.
+
+
+LaTeX Warning: Reference `fig:f4solution20' on page 19 undefined on input line 
+48.
+
+
+[19 <./figures/solution_F3_20.pdf> <./figures/solution_F5_20.pdf>])
+(./tables/main.tex)
+
+LaTeX Warning: Reference `tab:main' on page 20 undefined on input line 300.
+
+
+LaTeX Warning: Reference `tab:balanced20' on page 20 undefined on input line 30
+0.
+
+
+LaTeX Warning: Reference `tab:stress_app' on page 20 undefined on input line 30
+0.
+
+(./tables/ablation.tex)
+
+LaTeX Warning: Reference `tab:ablation' on page 20 undefined on input line 317.
+
+
+
+LaTeX Warning: Reference `fig:ablation' on page 20 undefined on input line 317.
+
+
+
+LaTeX Warning: Reference `tab:regression_app' on page 20 undefined on input lin
+e 317.
+
+
+[20 <./figures/solution_F4_20.pdf>]
+[21] (./tables/projection.tex)
+
+LaTeX Warning: Reference `tab:projection' on page 22 undefined on input line 33
+5.
+
+(./tables/confirmation.tex)
+
+LaTeX Warning: Reference `tab:fresh' on page 22 undefined on input line 351.
+
+
+LaTeX Warning: Reference `fig:recovery' on page 22 undefined on input line 351.
+
+
+
+[22 <./figures/ablation_ratios.pdf>]
+
+LaTeX Warning: Reference `tab:fresh_seeds_app' on page 23 undefined on input li
+ne 353.
+
+
+LaTeX Warning: Reference `tab:stress_app' on page 23 undefined on input line 35
+5.
+
+
+[23 <./figures/recovery_diagnostics.pdf>] (./tables/greeks.tex)
+
+LaTeX Warning: Reference `tab:greeks' on page 24 undefined on input line 374.
+
+
+LaTeX Warning: Reference `app:resolution' on page 24 undefined on input line 37
+7.
+
+(./comparison17.tex
+[24] (./tables/compF417.tex)
+
+LaTeX Warning: Reference `tab:compf417' on page 25 undefined on input line 13.
+
+
+LaTeX Warning: Reference `tab:compf417' on page 25 undefined on input line 13.
+
+(./tables/compF517.tex)
+
+LaTeX Warning: Reference `app:resolution' on page 25 undefined on input line 25
+.
+
+) (./validation18.tex
+[25]
+
+LaTeX Warning: Reference `sec:stab18_theory' on page 26 undefined on input line
+ 2.
+
+(./tables/regression18.tex) (./tables/f5_100_18.tex)
+
+LaTeX Warning: Reference `tab:fresh18' on page 26 undefined on input line 25.
+
+
+LaTeX Warning: Reference `fig:fresh18' on page 26 undefined on input line 25.
+
+
+LaTeX Warning: Reference `app:stability' on page 26 undefined on input line 25.
+
+
+
+[26 <./figures/competition17.pdf>]
+[27 <./figures/fresh18.pdf>]
+
+LaTeX Warning: Reference `app:stability' on page 28 undefined on input line 37.
+
+
+
+[28 <./figures/objective18.pdf>] (./tables/serial18.tex)
+
+LaTeX Warning: Reference `tab:serial18' on page 29 undefined on input line 47.
+
+)
+[29]
+
+LaTeX Warning: Reference `app:reproducibility' on page 30 undefined on input li
+ne 391.
+
+
+[30] (./appendices.tex
+
+LaTeX Warning: Reference `tab:payoffs' on page 31 undefined on input line 2.
+
+
+LaTeX Warning: Reference `tab:ranks' on page 31 undefined on input line 8.
+
+
+LaTeX Warning: Reference `sec:recovery' on page 31 undefined on input line 8.
+
+(./tables/ranks.tex)
+[31]
+[32]
+
+LaTeX Warning: Reference `sec:numerics' on page 33 undefined on input line 58.
+
+(./tables/regression.tex) (./tables/stress_primary.tex)
+(./tables/fresh_seeds.tex) (./tables/primary_seeds.tex)
+[33] (./appendix_resolution.tex
+[34] (./tables/resolution17.tex)
+
+LaTeX Warning: Reference `tab:res17' on page 35 undefined on input line 19.
+
+
+LaTeX Warning: Reference `fig:res17' on page 35 undefined on input line 19.
+
+(./tables/transport17.tex)
+
+LaTeX Warning: Reference `tab:trans17' on page 35 undefined on input line 29.
+
+
+[35]
+
+LaTeX Warning: Reference `eq:kron' on page 36 undefined on input line 34.
+
+
+[36 <./figures/resolution17.pdf>] (./tables/stability17.tex)
+
+LaTeX Warning: Reference `sec:validation18' on page 37 undefined on input line 
+54.
+
+) (./appendix_resolution_details.tex
+
+LaTeX Warning: Reference `tab:res17' on page 37 undefined on input line 4.
+
+
+LaTeX Warning: Reference `tab:res17' on page 37 undefined on input line 4.
+
+(./tables/res_worst17.tex) (./tables/rank17.tex) (./tables/probes17.tex)
+[37 <./figures/stability17.pdf>]
+[38] (./tables/cost.tex) (./tables/direct_primary.tex))
+(./appendix_stability.tex
+[39] (./tables/seeds18.tex) (./tables/gains18.tex) (./tables/near18.tex))
+[40]
+
+LaTeX Warning: Reference `app:stage20' on page 41 undefined on input line 112.
+
+) (./additional20.tex
+
+LaTeX Warning: Reference `tab:new_perseed' on page 41 undefined on input line 2
+.
+
+(./tables/new_seeds20.tex)
+[41]
+
+LaTeX Warning: Reference `fig:f1solution20' on page 42 undefined on input line 
+12.
+
+
+LaTeX Warning: Reference `fig:f4solution20' on page 42 undefined on input line 
+12.
+
+)
+[42]
+[43]
+No file paper.bbl.
+
+Package natbib Warning: There were undefined citations.
+
+(./paper.aux)
+
+LaTeX Warning: There were undefined references.
+
+
+LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
+
+
+Package rerunfilecheck Warning: File `paper.out' has changed.
+(rerunfilecheck)                Rerun to get outlines right
+(rerunfilecheck)                or use package `bookmark'.
+
+ )
+(see the transcript file for additional information)</usr/share/texlive/texmf-d
+ist/fonts/type1/public/amsfonts/cm/cmbx10.pfb></usr/share/texlive/texmf-dist/fo
+nts/type1/public/amsfonts/cm/cmbx12.pfb></usr/share/texlive/texmf-dist/fonts/ty
+pe1/public/amsfonts/cm/cmbx9.pfb></usr/share/texlive/texmf-dist/fonts/type1/pub
+lic/amsfonts/cm/cmex10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/am
+sfonts/cmextra/cmex9.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsf
+onts/cm/cmmi10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/c
+m/cmmi5.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi6
+.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi7.pfb></
+usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi8.pfb></usr/sha
+re/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi9.pfb></usr/share/texl
+ive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmib10.pfb></usr/share/texlive/t
+exmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></usr/share/texlive/texmf-di
+st/fonts/type1/public/amsfonts/cm/cmr12.pfb></usr/share/texlive/texmf-dist/font
+s/type1/public/amsfonts/cm/cmr6.pfb></usr/share/texlive/texmf-dist/fonts/type1/
+public/amsfonts/cm/cmr7.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/a
+msfonts/cm/cmr8.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/
+cm/cmr9.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmss1
+0.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb>
+</usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy6.pfb></usr/s
+hare/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy7.pfb></usr/share/te
+xlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb></usr/share/texlive/t
+exmf-dist/fonts/type1/public/amsfonts/cm/cmsy9.pfb></usr/share/texlive/texmf-di
+st/fonts/type1/public/amsfonts/cm/cmti10.pfb></usr/share/texlive/texmf-dist/fon
+ts/type1/public/amsfonts/cm/cmtt10.pfb></usr/share/texlive/texmf-dist/fonts/typ
+e1/public/amsfonts/symbols/msbm10.pfb>
+Output written on paper.pdf (43 pages, 865063 bytes).
+Transcript written on paper.log.

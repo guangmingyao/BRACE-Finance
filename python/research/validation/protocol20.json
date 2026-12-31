@@ -1,0 +1,10 @@
+{
+  "purpose":"Balance the simpler benchmarks using the frozen Stage 18 method; no changes to payoff, lifting, basis, or recovery.",
+  "seeds":[31021,31031,31041],
+  "cases":[["F1",1],["F2",8],["F2",100],["F3",8],["F3",100]],
+  "methods":["march60","global60"],
+  "primary":"march60",
+  "design":"fixed; 1024 fitting rows, degree 6, 60 slabs",
+  "reference":"F1/F2 analytical; F3 independent sign-aligned conditional RQMC with 8 scrambles, 2^15 paths in 8D and 2^16 in 100D",
+  "selection":"No configuration selected using any reference. Timing fields in parallel validation trials are not competitor timing evidence."
+}

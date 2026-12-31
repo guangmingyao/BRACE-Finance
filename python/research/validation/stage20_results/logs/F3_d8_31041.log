@@ -1,0 +1,3 @@
+F3_d8_31041 march60 obj 4.696e-05 common 4.696e-05 gain None secs 2.5
+F3_d8_31041 global60 obj 4.325e-05 common 4.325e-05 gain None secs 3.0
+DONE F3_d8_31041 [('march60', 2.17e-05), ('global60', 2.29e-05)] secs 32.0

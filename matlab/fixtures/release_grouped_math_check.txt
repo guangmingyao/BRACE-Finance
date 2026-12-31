@@ -1,0 +1,2 @@
+PASS grouped compressed monomials and operator contracts F3 500
+PASS grouped compressed monomials and operator contracts F4 100

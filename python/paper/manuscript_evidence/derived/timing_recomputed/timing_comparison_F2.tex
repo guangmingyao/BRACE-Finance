@@ -1,0 +1,16 @@
+\begin{table}[!htbp]
+\centering
+\small
+\caption{Standardized timing and pricing discrepancy for F2. Three matched seeds per dimension; 320 positive-time price queries per seed. Median relative RMS reference uncertainty (8D: $0$, 100D: $0$). Finite numerical reference uncertainties are not error certificates.}
+\label{tab:final_serial_F2}
+\begin{tabular}{@{}rlccrrr@{}}
+\toprule
+$d$ & Method & Median RMS & Worst RMS & Setup (s) & Eval. (s) & Total (s) \\
+\midrule
+8 & BRACE fixed & $1.07\times10^{-5}$ & $1.13\times10^{-5}$ & 1.333 & 0.007 & 1.341 \\
+8 & Analytical & $0$ & $0$ & $0$ & $1.01\times10^{-4}$ & $1.01\times10^{-4}$ \\
+100 & BRACE fixed & $1.17\times10^{-5}$ & $1.29\times10^{-5}$ & 1.097 & 0.020 & 1.112 \\
+100 & Analytical & $0$ & $0$ & $0$ & $1.92\times10^{-4}$ & $1.92\times10^{-4}$ \\
+\bottomrule
+\end{tabular}
+\end{table}

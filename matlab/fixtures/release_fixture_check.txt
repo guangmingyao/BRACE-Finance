@@ -1,0 +1,9 @@
+PASS archive F1_1D.mat bank (8, 56)
+PASS archive F2_8D.mat bank (8, 70)
+PASS archive F3_500D.mat bank (4, 152)
+PASS archive F3_8D.mat bank (8, 160)
+PASS archive F4_8D.mat bank (8, 142)
+PASS archive F5_8D.mat bank (8, 82)
+PASS archived exact trace/continuity; graph defect 0.004698470087054525
+march archived relative RMS 1.1929123342320958e-05
+globalPrice archived relative RMS 1.4099994052613522e-05

@@ -1,0 +1,14 @@
+research/legacy/models.py: OK
+research/legacy/compare_stage17.py: OK
+research/legacy/run_stage15.py: OK
+research/legacy/run_stage14.py: OK
+research/legacy/run_stage11.py: OK
+research/legacy/grouped7.py: OK
+research/legacy/collective7.py: OK
+research/legacy/recover12.py: OK
+research/legacy/recovery8.py: OK
+research/legacy/max8.py: OK
+research/legacy/reference_refinement.py: OK
+research/legacy/references.py: OK
+research/comparisons/experiment22.py: OK
+EXIT: 0

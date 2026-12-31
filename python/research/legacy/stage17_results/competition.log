@@ -1,0 +1,57 @@
+F4_d8_644 fixed 13.788 0.59
+F4_d8_644 transport 14.824 0.579
+F4_d8_644 mc10 0.232
+F4_d8_644 pca_rqmc10 0.253
+F4_d8_644 mc12 1.013
+F4_d8_644 pca_rqmc12 1.111
+F4_d8_644 mc14 4.129
+F4_d8_644 pca_rqmc14 4.249
+F4_d8_744 fixed 13.898 0.596
+F4_d8_744 transport 14.936 0.562
+F4_d8_744 mc10 0.229
+F4_d8_744 pca_rqmc10 0.238
+F4_d8_744 mc12 1.018
+F4_d8_744 pca_rqmc12 1.015
+F4_d8_744 mc14 4.142
+F4_d8_744 pca_rqmc14 4.348
+F4_d8_844 fixed 13.944 0.603
+F4_d8_844 transport 15.101 0.635
+F4_d8_844 mc10 0.273
+F4_d8_844 pca_rqmc10 0.309
+F4_d8_844 mc12 1.121
+F4_d8_844 pca_rqmc12 1.104
+F4_d8_844 mc14 4.377
+F4_d8_844 pca_rqmc14 4.484
+F5_d100_1245 fixed 2.696 0.082
+F5_d100_1245 transport 2.419 0.078
+F5_d100_1245 mc10 0.075
+F5_d100_1245 pca_rqmc10 0.2
+F5_d100_1245 conditional_rqmc10 0.286
+F5_d100_1245 mc12 0.3
+F5_d100_1245 pca_rqmc12 0.516
+F5_d100_1245 conditional_rqmc12 0.975
+F5_d100_1245 mc14 1.409
+F5_d100_1245 pca_rqmc14 1.835
+F5_d100_1245 conditional_rqmc14 3.529
+F5_d100_1345 fixed 2.137 0.082
+F5_d100_1345 transport 2.3 0.083
+F5_d100_1345 mc10 0.071
+F5_d100_1345 pca_rqmc10 0.18
+F5_d100_1345 conditional_rqmc10 0.277
+F5_d100_1345 mc12 0.287
+F5_d100_1345 pca_rqmc12 0.462
+F5_d100_1345 conditional_rqmc12 0.863
+F5_d100_1345 mc14 1.402
+F5_d100_1345 pca_rqmc14 1.784
+F5_d100_1345 conditional_rqmc14 3.478
+F5_d100_1445 fixed 2.049 0.081
+F5_d100_1445 transport 2.359 0.083
+F5_d100_1445 mc10 0.073
+F5_d100_1445 pca_rqmc10 0.18
+F5_d100_1445 conditional_rqmc10 0.273
+F5_d100_1445 mc12 0.32
+F5_d100_1445 pca_rqmc12 0.475
+F5_d100_1445 conditional_rqmc12 0.875
+F5_d100_1445 mc14 1.406
+F5_d100_1445 pca_rqmc14 1.8
+F5_d100_1445 conditional_rqmc14 3.505

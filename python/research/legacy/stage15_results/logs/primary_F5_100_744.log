@@ -1,0 +1,12 @@
+F5_d100_744 fixed_full 45 3.8
+F5_d100_744 fixed_no5 45 4.6
+F5_d100_744 fixed_shallow 24 4.9
+F5_d100_744 fixed_source 23 5.1
+F5_d100_744 fixed_payoff 33 5.4
+F5_d100_744 fixed_noanchors 37 5.9
+F5_d100_744 fixed_lean 16 6.2
+F5_d100_744 fixed_transport 45 6.7
+F5_d100_744 predictions frozen
+F5_d100_744 fixed baseline replay max absolute delta 3.0656871485845727e-10
+F5_d100_744 narrow baseline replay max absolute delta 1.0144598702743757e-09
+F5_d100_744 DONE 6.8 [('fixed_full', '0.00898'), ('fixed_no5', '0.01'), ('fixed_shallow', '0.00629'), ('fixed_source', '0.00292'), ('fixed_payoff', '0.0307'), ('fixed_noanchors', '0.00678'), ('fixed_lean', '0.00677'), ('fixed_transport', '0.000949')]

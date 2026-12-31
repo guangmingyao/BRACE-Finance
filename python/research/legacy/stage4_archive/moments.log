@@ -1,0 +1,8 @@
+F3  8D 42 moment_direct_32          r= 32 err=0.00010744 proj=5.5893e-05 init=0.00018475 res=0.0020411
+F3  8D 42 moment_direct_64          r= 63 err=2.7168e-05 proj=1.8127e-05 init=0.00014427 res=0.0020261
+F3  8D 42 moment-union_direct_32    r= 32 err=0.00016165 proj=9.3785e-05 init=0.00017381 res=0.0077717
+F3  8D 42 moment-union_direct_64    r= 64 err=2.638e-05 proj=1.7615e-05 init=0.00010956 res=0.0032672
+F5  8D 42 moment_direct_32          r= 32 err=0.0010883 proj=0.00045516 init=0.001004 res=0.019259
+F5  8D 42 moment_direct_64          r= 45 err=0.00069416 proj=0.00031988 init=0.00080398 res=0.0077059
+F5  8D 42 moment-union_direct_32    r= 32 err=0.002214 proj=0.0010496 init=0.0012594 res=0.11046
+F5  8D 42 moment-union_direct_64    r= 64 err=0.00057435 proj=0.00023983 init=0.00058852 res=0.012263

@@ -1,0 +1,7 @@
+F4_d8_1971 march30 obj 0.002381 common 0.002451 gain 3.466822536260241 secs 34.3
+F4_d8_1971 global30 obj 0.002327 common 0.002398 gain None secs 35.7
+F4_d8_1971 march60 obj 0.002451 common 0.00248 gain 3.9897455287465906 secs 38.9
+F4_d8_1971 global60 obj 0.002367 common 0.002397 gain None secs 40.6
+F4_d8_1971 march120 obj 0.002515 common 0.002515 gain 4.631417670502398 secs 43.5
+F4_d8_1971 global120 obj 0.002396 common 0.002396 gain None secs 44.7
+DONE F4_d8_1971 [('march30', 0.0002607), ('global30', 0.0002557), ('march60', 0.0002662), ('global60', 0.0002557), ('march120', 0.0002725), ('global120', 0.0002557)] secs 53.5

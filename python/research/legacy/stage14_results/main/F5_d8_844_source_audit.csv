@@ -1,0 +1,4 @@
+case,d,seed,test_design,source_abs_rms_max,source_rel_rms_max,source_points
+F5,8,844,uniform,0.0,0.0,0
+F5,8,844,fixed,0.0,0.0,0
+F5,8,844,adaptive,0.0,0.0,0

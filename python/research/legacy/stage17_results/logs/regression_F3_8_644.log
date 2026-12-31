@@ -1,0 +1,12 @@
+regression_F3_d8_644 baseline rank 53 elapsed 6.63
+regression_F3_d8_644 cap12 rank 29 elapsed 7.12
+regression_F3_d8_644 cap24 rank 41 elapsed 7.97
+regression_F3_d8_644 rows256 rank 53 elapsed 9.75
+regression_F3_d8_644 rows512 rank 53 elapsed 11.87
+regression_F3_d8_644 rows2048 rank 53 elapsed 13.62
+regression_F3_d8_644 slabs15 rank 53 elapsed 15.36
+regression_F3_d8_644 slabs30 rank 53 elapsed 16.17
+regression_F3_d8_644 slabs120 rank 53 elapsed 17.2
+regression_F3_d8_644 degree3 rank 53 elapsed 17.56
+regression_F3_d8_644 degree9 rank 53 elapsed 19.91
+DONE regression_F3_d8_644 11 20.02

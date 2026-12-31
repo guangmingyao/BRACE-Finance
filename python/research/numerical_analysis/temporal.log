@@ -1,0 +1,16 @@
+degree 6 slabs 240 s 1.18 total_error 1.4322786732978229e-05
+degree 6 slabs 480 s 1.86 total_error 1.432272603518788e-05
+fine reference change 1.6778475159580524e-10
+degree 1 slabs 15 s 0.08 total_error 0.00015825275137712922
+degree 1 slabs 30 s 0.13 total_error 4.301639528068893e-05
+degree 1 slabs 60 s 0.2 total_error 1.715795227647789e-05
+degree 1 slabs 120 s 0.5 total_error 1.4371984140342912e-05
+degree 3 slabs 15 s 0.27 total_error 1.442901084452702e-05
+degree 3 slabs 30 s 0.36 total_error 1.4329022472656417e-05
+degree 3 slabs 60 s 0.4 total_error 1.4325425952830576e-05
+degree 3 slabs 120 s 0.57 total_error 1.4323937551449512e-05
+degree 6 slabs 15 s 0.42 total_error 1.432607538964432e-05
+degree 6 slabs 30 s 0.37 total_error 1.432426883216413e-05
+degree 6 slabs 60 s 0.46 total_error 1.4323360448823798e-05
+degree 6 slabs 120 s 0.57 total_error 1.4322955467787383e-05
+PASS: all trajectories satisfy continuity and initial correction trace

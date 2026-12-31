@@ -1,0 +1,11 @@
+{
+  "status":"frozen after exploratory results on 644,744,844, before any 944/1044/1144 fits or labels",
+  "case":["F5",100],
+  "seeds":[944,1044,1144],
+  "methods":["adaptive_free","adaptive_gate","transport_free","transport_gate"],
+  "basis":"identical adaptive 45-column (ceiling) space in all four methods",
+  "transport_test":"512 initial fixed-law plus 128 broad plus 128 narrow plus 256 independently sampled transport points; same 1024 test rows",
+  "cost":"charge 256 additional raw rows on transport; all basis, source, factor, stabilization and inference work accounted for; no reuse of reference labels",
+  "primary_confirmation":"target-law RMS per seed, median and worst; narrow-law separately, projection floor, recovery gap and amplification; neither median nor per-seed superiority assumed",
+  "reference":"same 64+64 grids and independent 2^16 x 8 RQMC as main 100D protocol; competitors 2^10/12/14 x 4"
+}

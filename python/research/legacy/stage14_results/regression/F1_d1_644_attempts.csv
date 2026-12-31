@@ -1,0 +1,5 @@
+case,d,seed,design,cap,peak_log10,accepted
+F1,1,644,uniform,inf,0.13556287672299128,1
+F1,1,644,petrov,inf,0.16109483468721034,1
+F1,1,644,fixed,inf,0.16636940297571656,1
+F1,1,644,adaptive,inf,0.18095733986484372,1

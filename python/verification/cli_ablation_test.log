@@ -1,0 +1,9 @@
+Paper case F1; archival identifier F1; output /tmp/brace_example1_replay
+F1_d1_644 fixed_full 39 0.9
+F1_d1_644 fixed_shallow 18 1.1
+F1_d1_644 fixed_lean 16 1.4
+F1_d1_644 predictions frozen
+F1_d1_644 fixed baseline replay max absolute delta 5.722888829495787e-11
+F1_d1_644 narrow baseline replay max absolute delta 1.9644563753473676e-12
+F1_d1_644 DONE 1.4 [('fixed_full', '3.1e-05'), ('fixed_shallow', '0.000519'), ('fixed_lean', '0.000525')]
+Finished. New results/timings only; original archives are unchanged.

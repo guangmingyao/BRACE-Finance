@@ -1,0 +1,4 @@
+F4  8D 42 switch-total_direct_32    r= 32 err=0.0059751 proj=0.0049276 init=0.00073693 res=0.049771
+F4  8D 42 switch-total_direct_64    r= 39 err=0.0058197 proj=0.0047357 init=0.00075559 res=0.04663
+F4  8D 42 switch-total-union_direct_32 r= 32 err=0.029814 proj=0.015844 init=0.006781 res=0.39612
+F4  8D 42 switch-total-union_direct_64 r= 64 err=0.011509 proj=0.0041141 init=0.00094413 res=0.11985

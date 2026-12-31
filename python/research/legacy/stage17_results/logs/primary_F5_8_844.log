@@ -1,0 +1,12 @@
+primary_F5_d8_844 baseline rank 53 elapsed 2.68
+primary_F5_d8_844 cap12 rank 29 elapsed 2.84
+primary_F5_d8_844 cap24 rank 41 elapsed 3.26
+primary_F5_d8_844 rows256 rank 53 elapsed 4.0
+primary_F5_d8_844 rows512 rank 53 elapsed 4.72
+primary_F5_d8_844 rows2048 rank 53 elapsed 5.57
+primary_F5_d8_844 slabs15 rank 53 elapsed 6.36
+primary_F5_d8_844 slabs30 rank 53 elapsed 7.17
+primary_F5_d8_844 slabs120 rank 53 elapsed 8.13
+primary_F5_d8_844 degree3 rank 53 elapsed 8.45
+primary_F5_d8_844 degree9 rank 53 elapsed 10.44
+DONE primary_F5_d8_844 11 10.55

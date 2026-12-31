@@ -1,0 +1,18 @@
+Final submission release verification
+------------------------------------
+Five public Python smoke/unit tests passed.
+Original numerical and figure assets: 1157 files verified byte-for-byte
+against the input release.
+Archived data checker: 30 validation fits, 90 stability fits, 78 comparison
+records, 36 separately timed controls, benchmark identifier mapping passed.
+Extensions checker: 500D, serial scaling, temporal reference and slopes,
+financial parameter robustness passed.
+Resolution checker: archived reconstruction, numerical continuity, maturity
+trace and projection/recovery identities passed.
+Manuscript checks: 35 tables and 12 figures indexed; 150 timing records,
+12 Gamma rows, 11 near-maturity rows, 18 temporal rates, F1-F3 validation,
+10 lift-only rows and 7 F4 ablation rows passed.
+Lift audit: 30 trials / 60 grid groups and 63 F4 ablation errors computed
+from original arrays. 60 MAT files checked by exact Python round-trip.
+Native MATLAB was not executed; Python is the authoritative result source.
+All original scientific limitations remain.

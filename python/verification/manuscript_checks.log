@@ -1,0 +1,9 @@
+PASS: 150 rows, 30 complete paired workloads, 50 comparison groups; all numerical metrics recomputed from saved arrays; all BRACE replays passed.
+PASS: 12 Gamma table rows from original group records and derivative arrays.
+PASS: 11 near-maturity table rows from original price arrays and residual records.
+PASS: 18 observed temporal rates from unrounded differences.
+PASS: all standardized timing summary rows, 14 BRACE table rows and 3 F3 500D comparison rows.
+PASS: F1 independent validation table.
+PASS: F2 independent validation table.
+PASS: F3 independent validation table.
+PASS: table/figure snapshot asset inventory.

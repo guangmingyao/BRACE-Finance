@@ -1,0 +1,62 @@
+{
+  "purpose": "Independent paired validation of temporal-refinement failure and same-objective globally coupled space-time recovery as a diagnostic alternative, not a new basis or mandatory method.",
+  "seeds": {
+    "F1:1": [
+      1871
+    ],
+    "F2:8": [
+      1871
+    ],
+    "F3:8": [
+      1871
+    ],
+    "F4:8": [
+      1871,
+      1971,
+      2071
+    ],
+    "F5:8": [
+      1871,
+      1971,
+      2071
+    ],
+    "F5:100": [
+      1871,
+      1971,
+      2071,
+      2171,
+      2271,
+      2371
+    ]
+  },
+  "baseline": {
+    "action_cap": 36,
+    "basis_rows": 1024,
+    "recovery_rows": 1024,
+    "degree": 6,
+    "design": "fixed",
+    "slabs": [
+      30,
+      60,
+      120
+    ]
+  },
+  "regression": {
+    "slabs": [
+      60
+    ]
+  },
+  "transport_control": {
+    "case": "F5:100",
+    "slabs": [
+      60,
+      120
+    ],
+    "design": "same fixed basis; replace the final 256 residual rows with transported rows; march only"
+  },
+  "global": "Same basis and sampled strong residual, same slab polynomial degree and quadrature, independent endpoint unknowns coupled by exact continuity; zero initial correction. Eliminate local bubbles and solve condensed endpoint LS by square-root block QR. No price matching, ridge, penalty or altered model.",
+  "reference": "Fresh independent scrambles, conditional RQMC 2^16 x 8 for F5 100D; 2^15 x 8 for F3/F5 8D; exact analytic for F1/F2; high-order conditional quadrature and difference diagnostic for F4. Predictions frozen before reference calculation. Previously unused IDs; evaluate fixed and narrow grids.",
+  "diagnostics": "Compare total sampled quadrature residual, independent ordinary/transported probes, projection and recovery gap, full fixed basis, price errors and complete setup/recovery/online cost components. Sampled-value log norm and homogeneous prefix gain, exact discrete endpoint forcing perturbation Gramian. For global compare objective with march at same mesh. Compare shared fine-grid quadrature for refinement, not a certified continuum statement.",
+  "decision": "Do not tune based on fresh pricing errors. Test both alternatives transparently. Prefer the original frozen configuration unless a consistent scientifically justified alternative improves robustness; do not claim universal convergence or price accuracy from sampled minimization.",
+  "serial": "All six fresh F5 100D seeds, same 64 ordinary states and all nine TALL maturities, each setup charged standalone; serial single-BLAS-thread march60, transport60, global60, conditional RQMC powers 10,12,14 x 4 using distinct offset +1890000. Reference and diagnostic costs excluded; no parallel comparison claims."
+}

@@ -1,0 +1,59 @@
+{
+  "F1": {
+    "case": "F1",
+    "dimension": 1,
+    "method": "march60",
+    "seed": 1871,
+    "grid_points": 101,
+    "time_points": 69,
+    "max_abs_error": 9.507636561267852e-06
+  },
+  "F2": {
+    "case": "F2",
+    "dimension": 8,
+    "method": "march60",
+    "seed": 1871,
+    "tau": 0.25,
+    "grid_points": 729,
+    "max_abs_error": 2.4554903174043565e-06,
+    "rms_abs_error": 8.226006662358401e-07,
+    "rms_reference_uncertainty": 0.0,
+    "max_reference_uncertainty": 0.0
+  },
+  "F3": {
+    "case": "F3",
+    "dimension": 8,
+    "method": "march60",
+    "seed": 1871,
+    "tau": 0.25,
+    "grid_points": 729,
+    "max_abs_error": 9.56293511936157e-06,
+    "rms_abs_error": 3.1452019224326737e-06,
+    "rms_reference_uncertainty": 1.6954347248420733e-07,
+    "max_reference_uncertainty": 2.2785422094008664e-07
+  },
+  "F5": {
+    "case": "F5",
+    "dimension": 8,
+    "method": "march60",
+    "seed": 1871,
+    "tau": 0.25,
+    "grid_points": 729,
+    "max_abs_error": 2.6038419705998184e-05,
+    "rms_abs_error": 4.346057018333632e-06,
+    "rms_reference_uncertainty": 1.9332719114360697e-07,
+    "max_reference_uncertainty": 3.18952518817763e-07
+  },
+  "F4": {
+    "case": "F4",
+    "dimension": 8,
+    "method": "march60",
+    "seed": 1871,
+    "tau": 0.25,
+    "grid_points": 729,
+    "max_abs_error": 0.0001625054342823673,
+    "rms_abs_error": 4.649495396517932e-05,
+    "rms_reference_uncertainty": 1.1176239651970271e-12,
+    "max_reference_uncertainty": 5.576441218513306e-12
+  }
+}

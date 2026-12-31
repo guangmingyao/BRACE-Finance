@@ -1,0 +1,5 @@
+F1  1D 42 union_direct_32           r= 32 err=1.4017e-05 proj=1.0169e-06 init=8.2785e-05 res=0.0058229
+F2  8D 42 union_direct_32           r= 32 err=7.649e-06 proj=8.5092e-07 init=0.0002081 res=0.0053236
+F3  8D 42 union_direct_32           r= 32 err=0.00029074 proj=0.00025286 init=0.00012601 res=0.0028634
+F4  8D 42 union_direct_32           r= 32 err=0.033628 proj=0.017682 init=0.0072045 res=0.43117
+F5  8D 42 union_direct_32           r= 32 err=0.0032015 proj=0.0023529 init=0.00068957 res=0.018923

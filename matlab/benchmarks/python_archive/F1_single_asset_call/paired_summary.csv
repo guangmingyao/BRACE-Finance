@@ -1,0 +1,3 @@
+legacy_case,group,source,case,d,method,n,relative_rms_ratio_median,narrow_relative_rms_ratio_median,projection_rms_ratio_median,recovery_gap_ratio_median,offline_seconds_ratio_median,price_wins,worst_price_ratio
+F1,regression,archived_stage15,F1,1,fixed_lean,1,16.942956265396315,34.10451594284284,55.013326771872265,13.761660118090878,0.339319615988021,0,16.942956265396315
+F1,regression,archived_stage15,F1,1,fixed_shallow,1,16.760158588180605,23.20132707632655,54.35578176708292,13.622300699144889,0.3909133694310264,0,16.760158588180605

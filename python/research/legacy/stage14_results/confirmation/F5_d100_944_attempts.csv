@@ -1,0 +1,3 @@
+case,d,seed,design,cap,peak_log10,accepted
+F5,100,944,adaptive,inf,0.5467825444576673,1
+F5,100,944,transport,inf,0.39577646836681435,1

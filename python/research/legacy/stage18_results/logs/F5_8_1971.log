@@ -1,0 +1,7 @@
+F5_d8_1971 march30 obj 6.085e-05 common 6.085e-05 gain 4.730783052208547 secs 7.1
+F5_d8_1971 global30 obj 5.838e-05 common 5.838e-05 gain None secs 8.6
+F5_d8_1971 march60 obj 6.304e-05 common 6.304e-05 gain 10.813771423914234 secs 10.5
+F5_d8_1971 global60 obj 5.838e-05 common 5.838e-05 gain None secs 11.4
+F5_d8_1971 march120 obj 6.836e-05 common 6.836e-05 gain 27.70584417300223 secs 16.2
+F5_d8_1971 global120 obj 5.838e-05 common 5.838e-05 gain None secs 18.1
+DONE F5_d8_1971 [('march30', 0.0001822), ('global30', 0.0001875), ('march60', 0.0001815), ('global60', 0.0001875), ('march120', 0.0001846), ('global120', 0.0001875)] secs 147.9

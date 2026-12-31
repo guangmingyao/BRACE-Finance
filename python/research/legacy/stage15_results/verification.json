@@ -1,0 +1,10 @@
+{
+  "trials": 18,
+  "fits": 118,
+  "direct": 9,
+  "max_price_reconstruction": 0.0,
+  "max_continuity_defect": 0.0,
+  "max_maturity_defect": 0.0,
+  "max_projection_identity_abs": 4.336808689942018e-18,
+  "baseline_replay_max": 1.4093619778166033e-09
+}

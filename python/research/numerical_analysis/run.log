@@ -1,0 +1,10 @@
+{'dimension': 8, 'seed': 31021, 'states': 64, 'times': 9, 'setup_seconds': 3.418499011000222, 'online_seconds': 0.14421032900008868, 'total_seconds': 3.5627093400003105, 'max_replay_abs': 3.8613556796462944e-13}
+{'dimension': 100, 'seed': 31021, 'states': 64, 'times': 9, 'setup_seconds': 4.596282301000429, 'online_seconds': 0.16137549599989143, 'total_seconds': 4.75765779700032, 'max_replay_abs': 0.0}
+{'dimension': 500, 'seed': 31021, 'states': 64, 'times': 9, 'setup_seconds': 27.788958059999914, 'online_seconds': 1.73024610199991, 'total_seconds': 29.519204161999824, 'max_replay_abs': 0.0}
+{'dimension': 100, 'seed': 31031, 'states': 64, 'times': 9, 'setup_seconds': 5.138577365999936, 'online_seconds': 0.26617847099987557, 'total_seconds': 5.404755836999811, 'max_replay_abs': 0.0}
+{'dimension': 500, 'seed': 31031, 'states': 64, 'times': 9, 'setup_seconds': 28.09973410299972, 'online_seconds': 1.7787092109997502, 'total_seconds': 29.87844331399947, 'max_replay_abs': 0.0}
+{'dimension': 8, 'seed': 31031, 'states': 64, 'times': 9, 'setup_seconds': 3.3898603610000464, 'online_seconds': 0.07298031499976787, 'total_seconds': 3.4628406759998143, 'max_replay_abs': 1.7319479184152442e-14}
+{'dimension': 500, 'seed': 31041, 'states': 64, 'times': 9, 'setup_seconds': 26.574337818999993, 'online_seconds': 1.9555663659998572, 'total_seconds': 28.52990418499985, 'max_replay_abs': 0.0}
+{'dimension': 8, 'seed': 31041, 'states': 64, 'times': 9, 'setup_seconds': 3.92268498500016, 'online_seconds': 0.1138302939998539, 'total_seconds': 4.036515279000014, 'max_replay_abs': 1.4405143744511406e-14}
+{'dimension': 100, 'seed': 31041, 'states': 64, 'times': 9, 'setup_seconds': 4.847222645999864, 'online_seconds': 0.21119537800041144, 'total_seconds': 5.058418024000275, 'max_replay_abs': 0.0}
+PASS: all nine serial fits reproduced archived prices.

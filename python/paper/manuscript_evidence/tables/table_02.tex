@@ -1,0 +1,45 @@
+\begin{table}[!htbp]
+\centering
+\small
+\caption{Principal experimental groups. The benchmark identifiers and dimensions refer to the five fixed contracts defined in Section~\ref{sec:benchmarks}.}
+\label{tab:experimental_cohorts}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.35\linewidth}>{\raggedright\arraybackslash}p{0.31\linewidth}>{\raggedright\arraybackslash}p{0.30\linewidth}@{}}
+\toprule
+Study & Contracts and dimensions & Random seeds \\
+\midrule
+Initial accuracy tests
+& F1 (1D), F2 and F3 (8D)
+& 644 \\
+Matched multi-seed comparisons
+& F4 (8D, 50D, 100D), F5 (8D)
+& 644, 744, 844 \\
+Independent sampling confirmation
+& F4 (100D)
+& 1245, 1345, 1445 \\
+Independent benchmark validation
+& F1 (1D), F2 (8D, 100D), F3 (8D, 100D, 500D)
+& 31021, 31031, 31041 \\
+Spatial and temporal resolution studies
+& F1 (1D), F2/F3/F5 (8D), F4 (8D, 100D)
+& 644 (F1--F3); 644, 744, 844 (8D F4/F5); 1245, 1345, 1445 (100D F4) \\
+Independent recovery-stability study
+& F1--F5, including F4 (100D)
+& 1871 (F1--F3); 1871, 1971, 2071 (8D F4/F5); additionally 2171, 2271, 2371 (100D F4) \\
+Serial dimension scaling
+& F3 (8D, 100D, 500D)
+& 31021, 31031, 31041 \\
+Fixed-space temporal refinement
+& F1 (1D)
+& 31021 \\
+Financial-parameter sensitivity
+& F3 (8D)
+& 31021, 31031, 31041 \\
+Polynomial PDE comparison
+& F3 and F4 (8D)
+& 42021, 42031, 42041 \\
+Repeated pricing workload
+& F4 (100D)
+& 42021, 42031, 42041 \\
+\bottomrule
+\end{tabular}
+\end{table}

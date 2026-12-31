@@ -1,0 +1,197 @@
+{
+  "cpu_model": "AMD EPYC 9V74 80-Core Processor",
+  "logical_processors_available": 9,
+  "system_memory": "10206448 kB",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "states": 64,
+  "times": [
+    0.01,
+    0.05,
+    0.25,
+    0.5,
+    1.0
+  ]
+}
+F1   1 31021 BRACE fixed                      1.485 s
+F1   1 31021 Analytical                       0.000 s
+Completed paired workload F1 1 31021; archived BRACE predictions reproduced.
+F2   8 31021 BRACE fixed                      1.262 s
+F2   8 31021 Analytical                       0.000 s
+Completed paired workload F2 8 31021; archived BRACE predictions reproduced.
+F2 100 31021 BRACE fixed                      1.112 s
+F2 100 31021 Analytical                       0.000 s
+Completed paired workload F2 100 31021; archived BRACE predictions reproduced.
+F3   8 31021 BRACE fixed                      3.813 s
+F3   8 31021 Conditional RQMC 2^12 x 4        0.816 s
+F3   8 31021 Conditional RQMC 2^14 x 4        1.969 s
+F3   8 31021 Polynomial PDE p=3               0.156 s
+F3   8 31021 Polynomial PDE p=4               0.665 s
+F3   8 31021 Polynomial PDE p=5               3.247 s
+Completed paired workload F3 8 31021; archived BRACE predictions reproduced.
+F3 100 31021 BRACE fixed                      4.193 s
+F3 100 31021 Conditional RQMC 2^12 x 4        0.822 s
+F3 100 31021 Conditional RQMC 2^14 x 4        3.612 s
+Completed paired workload F3 100 31021; archived BRACE predictions reproduced.
+F3 500 31021 BRACE fixed                     27.214 s
+F3 500 31021 Conditional RQMC 2^12 x 4        5.066 s
+F3 500 31021 Conditional RQMC 2^14 x 4       18.969 s
+Completed paired workload F3 500 31021; archived BRACE predictions reproduced.
+F4   8   644 BRACE fixed                      3.749 s
+F4   8   644 BRACE transported                3.905 s
+F4   8   644 Conditional RQMC 2^12 x 4        0.530 s
+F4   8   644 Conditional RQMC 2^14 x 4        1.834 s
+F4   8   644 Polynomial PDE p=3               0.206 s
+F4   8   644 Polynomial PDE p=4               0.660 s
+F4   8   644 Polynomial PDE p=5               2.971 s
+Completed paired workload F4 8 644; archived BRACE predictions reproduced.
+F4  50   644 BRACE fixed                      3.967 s
+F4  50   644 BRACE transported                4.093 s
+F4  50   644 Conditional RQMC 2^12 x 4        0.936 s
+F4  50   644 Conditional RQMC 2^14 x 4        3.149 s
+Completed paired workload F4 50 644; archived BRACE predictions reproduced.
+F4 100   644 BRACE fixed                      6.349 s
+F4 100   644 BRACE transported                5.318 s
+F4 100   644 Conditional RQMC 2^12 x 4        0.952 s
+F4 100   644 Conditional RQMC 2^14 x 4        4.155 s
+F4 100   644 MC 2^10 x 4                      0.064 s
+F4 100   644 PCA_RQMC 2^10 x 4                0.188 s
+F4 100   644 MC 2^12 x 4                      0.332 s
+F4 100   644 PCA_RQMC 2^12 x 4                0.556 s
+F4 100   644 MC 2^14 x 4                      1.306 s
+F4 100   644 PCA_RQMC 2^14 x 4                1.768 s
+F4 100   644 Conditional RQMC 2^10 x 4        0.199 s
+Completed paired workload F4 100 644; archived BRACE predictions reproduced.
+F5   8   644 BRACE fixed                     22.116 s
+F5   8   644 BRACE transported               24.165 s
+F5   8   644 MC 2^10 x 4                      0.121 s
+F5   8   644 PCA_RQMC 2^10 x 4                0.168 s
+F5   8   644 MC 2^12 x 4                      0.457 s
+F5   8   644 PCA_RQMC 2^12 x 4                0.509 s
+F5   8   644 MC 2^14 x 4                      1.866 s
+F5   8   644 PCA_RQMC 2^14 x 4                1.980 s
+F5   8   644 GH/GL 12 x 48                    0.093 s
+F5   8   644 GH/GL 24 x 96                    0.297 s
+Completed paired workload F5 8 644; archived BRACE predictions reproduced.
+F2   8 31031 Analytical                       0.000 s
+F2   8 31031 BRACE fixed                      1.341 s
+Completed paired workload F2 8 31031; archived BRACE predictions reproduced.
+F2 100 31031 Analytical                       0.000 s
+F2 100 31031 BRACE fixed                      1.081 s
+Completed paired workload F2 100 31031; archived BRACE predictions reproduced.
+F3   8 31031 Polynomial PDE p=3               0.150 s
+F3   8 31031 Polynomial PDE p=4               0.649 s
+F3   8 31031 Polynomial PDE p=5               3.163 s
+F3   8 31031 BRACE fixed                      3.320 s
+F3   8 31031 Conditional RQMC 2^12 x 4        0.345 s
+F3   8 31031 Conditional RQMC 2^14 x 4        1.813 s
+Completed paired workload F3 8 31031; archived BRACE predictions reproduced.
+F3 100 31031 BRACE fixed                      5.210 s
+F3 100 31031 Conditional RQMC 2^12 x 4        0.919 s
+F3 100 31031 Conditional RQMC 2^14 x 4        3.294 s
+Completed paired workload F3 100 31031; archived BRACE predictions reproduced.
+F3 500 31031 BRACE fixed                     24.702 s
+F3 500 31031 Conditional RQMC 2^12 x 4        3.694 s
+F3 500 31031 Conditional RQMC 2^14 x 4       15.207 s
+Completed paired workload F3 500 31031; archived BRACE predictions reproduced.
+F4   8   744 Conditional RQMC 2^14 x 4        1.777 s
+F4   8   744 Polynomial PDE p=3               0.228 s
+F4   8   744 Polynomial PDE p=4               0.877 s
+F4   8   744 Polynomial PDE p=5               2.907 s
+F4   8   744 BRACE fixed                      2.965 s
+F4   8   744 BRACE transported                3.851 s
+F4   8   744 Conditional RQMC 2^12 x 4        0.437 s
+Completed paired workload F4 8 744; archived BRACE predictions reproduced.
+F4  50   744 Conditional RQMC 2^14 x 4        2.981 s
+F4  50   744 BRACE fixed                      3.740 s
+F4  50   744 BRACE transported                3.495 s
+F4  50   744 Conditional RQMC 2^12 x 4        0.643 s
+Completed paired workload F4 50 744; archived BRACE predictions reproduced.
+F4 100   744 Conditional RQMC 2^14 x 4        3.508 s
+F4 100   744 MC 2^10 x 4                      0.069 s
+F4 100   744 PCA_RQMC 2^10 x 4                0.163 s
+F4 100   744 MC 2^12 x 4                      0.282 s
+F4 100   744 PCA_RQMC 2^12 x 4                0.412 s
+F4 100   744 MC 2^14 x 4                      1.298 s
+F4 100   744 PCA_RQMC 2^14 x 4                2.071 s
+F4 100   744 Conditional RQMC 2^10 x 4        0.396 s
+F4 100   744 BRACE fixed                      5.092 s
+F4 100   744 BRACE transported                5.305 s
+F4 100   744 Conditional RQMC 2^12 x 4        1.117 s
+Completed paired workload F4 100 744; archived BRACE predictions reproduced.
+F5   8   744 PCA_RQMC 2^10 x 4                0.156 s
+F5   8   744 MC 2^12 x 4                      0.481 s
+F5   8   744 PCA_RQMC 2^12 x 4                0.539 s
+F5   8   744 MC 2^14 x 4                      1.959 s
+F5   8   744 PCA_RQMC 2^14 x 4                2.387 s
+F5   8   744 GH/GL 12 x 48                    0.068 s
+F5   8   744 GH/GL 24 x 96                    0.389 s
+F5   8   744 BRACE fixed                     25.299 s
+F5   8   744 BRACE transported               28.161 s
+F5   8   744 MC 2^10 x 4                      0.228 s
+Completed paired workload F5 8 744; archived BRACE predictions reproduced.
+F1   1 31031 Analytical                       0.001 s
+F1   1 31031 BRACE fixed                      0.622 s
+Completed paired workload F1 1 31031; archived BRACE predictions reproduced.
+F2 100 31041 BRACE fixed                      1.220 s
+F2 100 31041 Analytical                       0.000 s
+Completed paired workload F2 100 31041; archived BRACE predictions reproduced.
+F3   8 31041 BRACE fixed                      3.074 s
+F3   8 31041 Conditional RQMC 2^12 x 4        0.312 s
+F3   8 31041 Conditional RQMC 2^14 x 4        1.424 s
+F3   8 31041 Polynomial PDE p=3               0.124 s
+F3   8 31041 Polynomial PDE p=4               0.700 s
+F3   8 31041 Polynomial PDE p=5               3.340 s
+Completed paired workload F3 8 31041; archived BRACE predictions reproduced.
+F3 100 31041 BRACE fixed                      3.742 s
+F3 100 31041 Conditional RQMC 2^12 x 4        0.836 s
+F3 100 31041 Conditional RQMC 2^14 x 4        3.206 s
+Completed paired workload F3 100 31041; archived BRACE predictions reproduced.
+F3 500 31041 BRACE fixed                     26.687 s
+F3 500 31041 Conditional RQMC 2^12 x 4        4.296 s
+F3 500 31041 Conditional RQMC 2^14 x 4       19.225 s
+Completed paired workload F3 500 31041; archived BRACE predictions reproduced.
+F4   8   844 Polynomial PDE p=5               3.913 s
+F4   8   844 BRACE fixed                      4.677 s
+F4   8   844 BRACE transported                3.392 s
+F4   8   844 Conditional RQMC 2^12 x 4        0.468 s
+F4   8   844 Conditional RQMC 2^14 x 4        2.546 s
+F4   8   844 Polynomial PDE p=3               0.185 s
+F4   8   844 Polynomial PDE p=4               0.925 s
+Completed paired workload F4 8 844; archived BRACE predictions reproduced.
+F4  50   844 Conditional RQMC 2^12 x 4        0.706 s
+F4  50   844 Conditional RQMC 2^14 x 4        2.859 s
+F4  50   844 BRACE fixed                      4.001 s
+F4  50   844 BRACE transported                3.345 s
+Completed paired workload F4 50 844; archived BRACE predictions reproduced.
+F4 100   844 MC 2^12 x 4                      0.277 s
+F4 100   844 PCA_RQMC 2^12 x 4                0.487 s
+F4 100   844 MC 2^14 x 4                      1.369 s
+F4 100   844 PCA_RQMC 2^14 x 4                1.686 s
+F4 100   844 Conditional RQMC 2^10 x 4        0.295 s
+F4 100   844 BRACE fixed                      4.029 s
+F4 100   844 BRACE transported                4.686 s
+F4 100   844 Conditional RQMC 2^12 x 4        0.935 s
+F4 100   844 Conditional RQMC 2^14 x 4        3.473 s
+F4 100   844 MC 2^10 x 4                      0.071 s
+F4 100   844 PCA_RQMC 2^10 x 4                0.190 s
+Completed paired workload F4 100 844; archived BRACE predictions reproduced.
+F5   8   844 MC 2^14 x 4                      1.842 s
+F5   8   844 PCA_RQMC 2^14 x 4                2.508 s
+F5   8   844 GH/GL 12 x 48                    0.069 s
+F5   8   844 GH/GL 24 x 96                    0.274 s
+F5   8   844 BRACE fixed                     24.454 s
+F5   8   844 BRACE transported               25.865 s
+F5   8   844 MC 2^10 x 4                      0.115 s
+F5   8   844 PCA_RQMC 2^10 x 4                0.130 s
+F5   8   844 MC 2^12 x 4                      0.519 s
+F5   8   844 PCA_RQMC 2^12 x 4                0.529 s
+Completed paired workload F5 8 844; archived BRACE predictions reproduced.
+F1   1 31041 BRACE fixed                      0.762 s
+F1   1 31041 Analytical                       0.000 s
+Completed paired workload F1 1 31041; archived BRACE predictions reproduced.
+F2   8 31041 BRACE fixed                      1.349 s
+F2   8 31041 Analytical                       0.000 s
+Completed paired workload F2 8 31041; archived BRACE predictions reproduced.
+PASS: 150 method/seed runs finished.

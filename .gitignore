@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+runs/
+generated/
+*.aux
+*.bbl
+*.blg
+*.out
+*.synctex.gz
+.DS_Store
+
+matlab_results/
