@@ -81,6 +81,15 @@ The lift-only comparison and the expanded F4 worst-error ablation table are repr
 
 Both folders preserve the original BRACE lifting, shifted inverse actions, graph compression and slabwise residual recovery. The solver and benchmark definitions remain unchanged; the new diagnostic is a separate reference-independent lift evaluation and retrospective error assessment.
 
-## Citation and licensing
 
-See [CITATION.cff](CITATION.cff). Confirm the final author list, manuscript title, citation metadata and license before making the GitHub repository public. No publication or DOI is claimed. See [LICENSE_NOTE.md](LICENSE_NOTE.md).
+## Citation
+
+If you use BRACE-Finance in your research, please cite:
+
+Rubasinghe Kattadige Kalani, Yumeng Ren, Yan Ma, and Guangming Yao (2026). *BRACE-Finance: Payoff-adapted space-time residual recovery for high-dimensional European option pricing.* Manuscript.
+
+Citation metadata is available in [CITATION.cff](CITATION.cff).
+
+## Licensing
+
+See [LICENSE_NOTE.md](LICENSE_NOTE.md) for the current licensing status.
